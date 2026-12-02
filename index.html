@@ -1,0 +1,1628 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kate Shin-Ae Song HR Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kate Shin-Ae Song — HR & AI Talent Partner portfolio with a live TalentMatch AI recruiting tool.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cooklovepray-ux.github.io/katesong-hr-portfolio/">
+<meta property="og:title" content="Kate Shin-Ae Song | HR & AI Talent Partner">
+<meta property="og:description" content="15+ years of global HR &amp; executive search, plus TalentMatch AI: a live JD-resume matching and STAR interview question tool built with vibe coding.">
+<meta property="og:image" content="https://cooklovepray-ux.github.io/katesong-hr-portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          bg: 'var(--bg)', surface: 'var(--surface)', surface2: 'var(--surface-2)', line: 'var(--line)',
+          ink: 'var(--ink)', muted: 'var(--muted)', navy: 'var(--navy)', header: 'var(--header)',
+          accent: 'var(--accent)', accentsoft: 'var(--accent-soft)', btn: 'var(--btn)', btnhover: 'var(--btn-hover)',
+          good: 'var(--good)', goodsoft: 'var(--good-soft)', warn: 'var(--warn)', warnsoft: 'var(--warn-soft)',
+          bad: 'var(--bad)', badsoft: 'var(--bad-soft)'
+        },
+        fontFamily: {
+          sans: ['Inter', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'system-ui', 'sans-serif'],
+          display: ['Space Grotesk', 'Inter', 'Noto Sans KR', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  };
+</script>
+<style>
+  /* Layout: enterprise two-pane workspace — inputs left, decision dashboard right; stacks on phones. */
+  :root {
+    --bg: #F3F5F9; --surface: #FFFFFF; --surface-2: #EBF0F6; --line: #D8E0EB;
+    --ink: #15243C; --muted: #56677F; --navy: #1B365D; --header: #1B365D;
+    --accent: #2B6CB0; --accent-soft: #E5EEF8; --btn: #2B6CB0; --btn-hover: #245C98;
+    --good: #1C7A4B; --good-soft: #E2F2E9; --warn: #9A5A06; --warn-soft: #FBF0DC;
+    --bad: #B42318; --bad-soft: #FCE7E4; --cta2: #1B365D; --shadow: 0 1px 2px rgba(27,54,93,.06), 0 6px 20px rgba(27,54,93,.07); --band-alt: #FFFFFF; --header-glass: rgba(255,255,255,.92); --mark: #FFF1B8; --mark-ink: #15243C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0C1524; --surface: #132036; --surface-2: #1A2A44; --line: #273A57;
+      --ink: #E4EBF5; --muted: #9AACC4; --navy: #BFD3EE; --header: #0F2140;
+      --accent: #6FA6E4; --accent-soft: #1B3254; --btn: #3278C2; --btn-hover: #3F88D6;
+      --good: #57C98F; --good-soft: #12301F; --warn: #E6A84E; --warn-soft: #362812;
+      --bad: #F2786C; --bad-soft: #3A1916; --cta2: #2D5C9A; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25); --band-alt: #101B2E; --header-glass: rgba(19,32,54,.94); --mark: #4A3F12; --mark-ink: #FFF3C4;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0C1524; --surface: #132036; --surface-2: #1A2A44; --line: #273A57;
+    --ink: #E4EBF5; --muted: #9AACC4; --navy: #BFD3EE; --header: #0F2140;
+    --accent: #6FA6E4; --accent-soft: #1B3254; --btn: #3278C2; --btn-hover: #3F88D6;
+    --good: #57C98F; --good-soft: #12301F; --warn: #E6A84E; --warn-soft: #362812;
+    --bad: #F2786C; --bad-soft: #3A1916; --cta2: #2D5C9A; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25); --band-alt: #101B2E; --header-glass: rgba(19,32,54,.94); --mark: #4A3F12; --mark-ink: #FFF3C4;
+    color-scheme: dark;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Inter, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1, h2, h3 { text-wrap: balance; }
+  body { word-break: keep-all; overflow-wrap: break-word; }
+  .tnum { font-variant-numeric: tabular-nums; }
+  .eyebrow { letter-spacing: .08em; text-transform: uppercase; }
+  mark.ev { background: var(--mark); color: var(--mark-ink); padding: 0 2px; border-radius: 3px; }
+  textarea { resize: vertical; }
+  textarea:focus, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bar-fill { transition: width .8s cubic-bezier(.2,.7,.2,1); }
+  .gauge-arc { transition: stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin { animation: spin .8s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { .bar-fill, .gauge-arc { transition: none; } .spin { animation: none; } }
+  .shadow-card { box-shadow: var(--shadow); }
+  .site-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: var(--header-glass); backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid var(--line); }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 40; background: var(--surface); }
+  #overview, #lab, #record, #business, #contact { scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 112px); }
+  @media (min-width: 1024px) { #overview, #lab, #record, #business, #contact { scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 64px); } }
+  .hero { background: #1B365D; background-image: radial-gradient(circle at 85% 20%, rgba(43,108,176,.55), transparent 55%), linear-gradient(180deg, #1B365D, #142B4B); }
+  .band { background: var(--bg); }
+  .band-alt { background: var(--band-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .nav-scroll { scrollbar-width: none; } .nav-scroll::-webkit-scrollbar { display: none; }
+  .live-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+  @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } html { scroll-behavior: auto; } }
+</style>
+
+<div id="root"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+/* ==========================================================================
+   TalentMatch AI — JD ↔ Resume matching & STAR interview guide
+   Local rule / keyword / competency engine. No API key, no network calls:
+   candidate data never leaves the browser.
+   Built by Kate Shin-Ae Song
+   ========================================================================== */
+const { useState, useRef, useEffect } = React;
+const html = htm.bind(React.createElement);
+
+/* ---------------------------------------------------------------- matching */
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function mkMatcher(s) {
+  if (s instanceof RegExp) return { re: s, pre: false };
+  const t = s.toLowerCase();
+  if (/^[\x00-\x7f]+$/.test(t)) {
+    const tail = t.length <= 3 ? 's?(?![a-z0-9])' : '';
+    return { re: new RegExp('(^|[^a-z0-9])' + esc(t) + tail, 'i'), pre: true };
+  }
+  return { re: new RegExp(esc(t).replace(/\s+/g, '\\s*'), 'i'), pre: false };
+}
+function findIn(matchers, text) {
+  for (const mm of matchers) {
+    const m = mm.re.exec(text);
+    if (m) {
+      const lead = mm.pre ? m[1].length : 0;
+      return { idx: m.index + lead, len: m[0].length - lead };
+    }
+  }
+  return null;
+}
+
+/* ------------------------------------------------- competency dictionary
+   cat: hard = job skills, domain = industry / market, soft = behaviours   */
+const DICT = [
+  // hard skills — sales
+  { id: 'b2b_sales', cat: 'hard', en: 'B2B Sales', ko: 'B2B 영업', syn: ['b2b', 'enterprise sales', 'corporate client', '기업 영업', '법인 영업', '기업 고객'] },
+  { id: 'saas', cat: 'hard', en: 'SaaS Selling', ko: 'SaaS 영업', syn: ['saas', 'software as a service', '구독형 소프트웨어', '클라우드 소프트웨어'] },
+  { id: 'full_cycle', cat: 'hard', en: 'Full-cycle Sales Ownership', ko: '영업 전 과정 리드 (Full-cycle)', syn: ['full sales cycle', 'full-cycle', 'full cycle', 'end-to-end sales', 'end-to-end', '영업 전 과정', '발굴부터 계약', '전 주기'] },
+  { id: 'new_biz', cat: 'hard', en: 'New Business Hunting', ko: '신규 고객 개척', syn: ['new business', 'new logo', 'hunting', 'prospecting', 'outbound', /new [a-z\- ]{0,20}accounts?/i, '아웃바운드', '신규 고객', '신규 영업', '신규 개척', '잠재 고객 발굴'] },
+  { id: 'pipeline', cat: 'hard', en: 'Pipeline & Forecasting', ko: '파이프라인·포캐스트 관리', syn: ['pipeline', 'forecast', '파이프라인', '포캐스트', '매출 예측'] },
+  { id: 'crm', cat: 'hard', en: 'CRM (Salesforce / HubSpot)', ko: 'CRM 활용 (Salesforce / HubSpot)', syn: ['salesforce', 'hubspot', 'crm', 'pipedrive', '세일즈포스', '허브스팟'] },
+  { id: 'negotiation', cat: 'hard', en: 'Negotiation & Closing', ko: '협상 및 계약 클로징', syn: ['negotiat', 'closing', 'closed', 'close deals', '협상', '계약 체결', '클로징', '수주'] },
+  { id: 'quota', cat: 'hard', en: 'Quota Attainment', ko: '목표(쿼터) 달성', syn: ['quota', 'attainment', 'revenue target', 'exceeded', '목표 달성', '목표 대비', '달성률', '매출 목표', '초과 달성'] },
+  { id: 'consultative', cat: 'hard', en: 'Consultative Selling Method', ko: '컨설팅형 영업 방법론', syn: ['consultative', 'solution selling', 'spin selling', 'spin', 'value-based', 'value selling', '컨설팅형 영업', '솔루션 영업', '가치 기반', '영업 방법론'] },
+  { id: 'demo', cat: 'hard', en: 'Discovery & Product Demos', ko: '니즈 발굴·제품 데모', syn: ['demo', 'discovery', 'presentation', 'pitch', '데모', '디스커버리', '프레젠테이션', '시연', '니즈를 발굴', '니즈 발굴'] },
+  { id: 'account_mgmt', cat: 'hard', en: 'Account Expansion (Upsell / Renewal)', ko: '기존 고객 확장 (업셀·갱신)', syn: ['upsell', 'up-sell', 'cross-sell', 'renewal', 'account management', 'expansion', '업셀', '크로스셀', '갱신', '재계약', '고객 확장'] },
+  { id: 'exec_selling', cat: 'hard', en: 'C-level / Finance Buyer Selling', ko: 'C레벨·재무 의사결정자 영업', syn: ['c-level', 'cfo', 'decision maker', 'finance team', 'treasury', 'executive buyer', 'C레벨', '의사결정자', '의사결정권자', '재무팀', '재무·회계', '재무 조직', '경영진'] },
+  { id: 'english', cat: 'hard', en: 'Business English', ko: '비즈니스 영어', syn: ['english', 'bilingual', 'toeic', 'opic', 'toefl', 'ielts', '영어'] },
+  // hard skills — general / other functions
+  { id: 'data', cat: 'hard', en: 'Data Analysis', ko: '데이터 분석', syn: ['sql', 'excel', 'tableau', 'looker', 'power bi', 'data analysis', 'analytics', '데이터 분석', '엑셀'] },
+  { id: 'python', cat: 'hard', en: 'Python', ko: 'Python', syn: ['python', 'pandas', '파이썬'] },
+  { id: 'frontend', cat: 'hard', en: 'Frontend (JS / React)', ko: '프론트엔드 (JS / React)', syn: ['javascript', 'typescript', 'react', 'vue', 'frontend', '프론트엔드'] },
+  { id: 'backend', cat: 'hard', en: 'Backend (Java / Node)', ko: '백엔드 (Java / Node)', syn: ['java', 'spring', 'node.js', 'backend', 'kotlin', '백엔드'] },
+  { id: 'cloud', cat: 'hard', en: 'Cloud (AWS / GCP)', ko: '클라우드 (AWS / GCP)', syn: ['aws', 'gcp', 'azure', 'kubernetes', 'docker', '클라우드'] },
+  { id: 'ml', cat: 'hard', en: 'ML / AI', ko: 'ML / AI', syn: ['machine learning', 'deep learning', 'llm', 'nlp', '머신러닝', '딥러닝', '인공지능'] },
+  { id: 'recruiting', cat: 'hard', en: 'Recruiting & Sourcing', ko: '채용·소싱', syn: ['recruit', 'sourcing', 'talent acquisition', 'headhunt', 'ats', 'greenhouse', 'lever', '채용', '소싱', '헤드헌팅', '면접 설계'] },
+  { id: 'hr_ops', cat: 'hard', en: 'HR Operations', ko: '인사 운영', syn: ['hrbp', 'compensation', 'payroll', 'hris', 'onboarding', 'employer brand', 'performance review', '인사 운영', '평가 보상', '보상', '온보딩', '노무', '급여'] },
+  { id: 'marketing', cat: 'hard', en: 'Marketing', ko: '마케팅', syn: ['marketing', 'campaign', 'seo', 'performance marketing', '마케팅', '캠페인', '퍼포먼스'] },
+  { id: 'pm', cat: 'hard', en: 'Project Management', ko: '프로젝트 관리', syn: ['project management', 'jira', 'agile', 'scrum', 'roadmap', '프로젝트 관리', '애자일', '일정 관리'] },
+  { id: 'cs', cat: 'hard', en: 'Customer Success', ko: '고객 성공(CS)', syn: ['customer success', 'customer support', 'churn', 'nps', 'voc', '고객 성공', '고객 지원', '고객 응대', '이탈 방지'] },
+  // domain / industry
+  { id: 'fintech', cat: 'domain', en: 'Fintech / Payments', ko: '핀테크·결제 산업', syn: ['fintech', 'payment', 'corporate card', 'expense management', 'spend management', 'banking', 'remittance', 'pg', '핀테크', '결제', '법인카드', '비용관리', '비용 관리', '송금', '금융', '은행'] },
+  { id: 'compliance', cat: 'domain', en: 'Financial Compliance (KYC / AML)', ko: '금융 규제·컴플라이언스 (KYC/AML)', syn: ['kyc', 'aml', 'compliance', 'regulat', '컴플라이언스', '금융 규제', '자금세탁', '전자금융'] },
+  { id: 'enterprise_mkt', cat: 'domain', en: 'Mid-market & Enterprise Customers', ko: '미드마켓·엔터프라이즈 고객', syn: ['enterprise', 'mid-market', 'listed compan', 'fortune 500', '엔터프라이즈', '미드마켓', '대기업', '중견기업', '상장사'] },
+  { id: 'apac', cat: 'domain', en: 'APAC / Regional Market', ko: 'APAC·글로벌 시장', syn: ['apac', 'asia-pacific', 'asia pacific', 'regional', 'global', 'cross-border', '리저널', '글로벌', '해외', '아시아'] },
+  { id: 'hospitality', cat: 'domain', en: 'Hospitality / Travel', ko: '호텔·여행·숙박', syn: ['hospitality', 'hotel', 'travel', 'airbnb', 'guest', '호텔', '호스피탈리티', '숙박', '여행', '에어비앤비', '게스트'] },
+  { id: 'hr_tech', cat: 'domain', en: 'HR Tech', ko: 'HR 테크', syn: ['hr saas', 'hr tech', 'hr software', 'hris', 'HR 솔루션', 'HR 테크'] },
+  { id: 'ecommerce', cat: 'domain', en: 'E-commerce / Retail', ko: '이커머스·리테일', syn: ['e-commerce', 'ecommerce', 'retail', 'marketplace', 'd2c', '이커머스', '커머스', '리테일', '유통'] },
+  { id: 'healthcare', cat: 'domain', en: 'Healthcare / Bio', ko: '헬스케어·바이오', syn: ['healthcare', 'medical', 'pharma', 'biotech', 'hospital', '헬스케어', '의료', '제약', '바이오'] },
+  { id: 'gaming', cat: 'domain', en: 'Gaming', ko: '게임', syn: ['gaming', 'game studio', '게임'] },
+  { id: 'manufacturing', cat: 'domain', en: 'Manufacturing', ko: '제조', syn: ['manufacturing', 'factory', 'supply chain', '제조', '공장', '생산 관리'] },
+  { id: 'edtech', cat: 'domain', en: 'Education / EdTech', ko: '교육·에듀테크', syn: ['edtech', 'education', 'e-learning', '에듀테크', '교육 서비스'] },
+  { id: 'logistics', cat: 'domain', en: 'Logistics', ko: '물류', syn: ['logistics', 'fulfillment', 'last-mile', '물류', '배송'] },
+  // soft skills
+  { id: 'leadership', cat: 'soft', en: 'Leadership & Coaching', ko: '리더십·코칭', syn: ['mentor', 'coach', 'leadership', 'team lead', 'led ', 'managed a team', 'people manager', '멘토링', '코칭', '리더십', '팀장', '이끌', '리드'] },
+  { id: 'collaboration', cat: 'soft', en: 'Cross-functional Collaboration', ko: '유관부서 협업', syn: ['cross-functional', 'cross functional', 'collaborat', 'partner with', 'partnered', 'worked with', '협업', '유관부서', '유관 부서'] },
+  { id: 'communication', cat: 'soft', en: 'Stakeholder Communication', ko: '이해관계자 커뮤니케이션', syn: ['communicat', 'stakeholder', 'storytelling', '커뮤니케이션', '소통', '이해관계자'] },
+  { id: 'ownership', cat: 'soft', en: 'Ownership & Drive', ko: '주도성·오너십', syn: ['ownership', 'self-starter', 'proactive', 'initiative', 'from zero', 'from scratch', '주도', '오너십', '자기주도', '0에서'] },
+  { id: 'adaptability', cat: 'soft', en: 'Startup Adaptability', ko: '스타트업 적응력', syn: ['fast-paced', 'startup', 'ambiguity', 'adaptab', 'hyper-growth', '스타트업', '빠르게 성장', '빠르게 변화', '불확실성'] },
+  { id: 'growth', cat: 'soft', en: 'Learning Agility', ko: '학습 민첩성', syn: ['certification', 'certified', 'course', 'bootcamp', 'learning', 'studied', 'self-taught', '수료', '자격증', '학습', '교육 이수', '부트캠프'] },
+  { id: 'customer', cat: 'soft', en: 'Customer Centricity', ko: '고객 중심 사고', syn: ['customer-centric', 'customer obsession', 'customer first', '고객 중심', '고객 관점'] },
+  { id: 'results', cat: 'soft', en: 'Results Orientation', ko: '성과 지향', syn: ['track record', 'results-driven', 'achiev', 'exceed', 'ranked', 'top performer', '성과', '달성', '초과', '상위'] }
+];
+DICT.forEach(d => { d.m = d.syn.map(mkMatcher); });
+const DMAP = Object.fromEntries(DICT.map(d => [d.id, d]));
+const TRANSITION_DOMAINS = ['hospitality', 'hr_tech', 'ecommerce', 'healthcare', 'gaming', 'manufacturing', 'edtech', 'logistics'];
+const ACRONYM_STOP = new Set(['AE', 'SDR', 'BDR', 'JD', 'HQ', 'OK', 'US', 'UK', 'KR', 'KRW', 'USD', 'IT', 'HR', 'CS', 'AM', 'PM', 'CEO', 'CTO', 'COO', 'VP', 'TBD', 'FAQ', 'II', 'III', 'NEW', 'THE', 'AND']);
+
+/* ------------------------------------------------------- JD section parse */
+const SEC_W = { req: 1.5, resp: 1.0, none: 1.0, about: 0.7, pref: 0.6 };
+const SEC_RX = [
+  ['pref', /(nice[- ]to[- ]have|preferred|bonus|pluses|우대|가산점)/i],
+  ['req', /(requirement|qualification|must[- ]have|what you bring|who you are|자격\s*요건|필수|지원\s*자격|필요\s*역량|자격\s*사항)/i],
+  ['resp', /(what you('|’)ll do|responsibilit|the role|your role|주요\s*업무|담당\s*업무|업무\s*내용|하는\s*일)/i],
+  ['about', /(about|회사\s*소개|팀\s*소개|기업\s*소개)/i]
+];
+function parseJD(jd) {
+  const out = []; let sec = 'none';
+  for (const raw of jd.split(/\r?\n/)) {
+    const t = raw.trim(); if (!t) continue;
+    const bullet = /^[•·▪●○◦\-–—*]/.test(t);
+    if (!bullet && t.length <= 45 && !/[.。]$/.test(t)) {
+      const hit = SEC_RX.find(([, rx]) => rx.test(t));
+      if (hit) { sec = hit[0]; continue; }
+    }
+    let lineSec = sec;
+    if (/^[\[(]?\s*(필수|required|must)\s*[\])]/i.test(t)) lineSec = 'req';
+    if (/^[\[(]?\s*(우대|preferred|plus)\s*[\])]/i.test(t)) lineSec = 'pref';
+    out.push({ text: t, sec: lineSec, w: SEC_W[lineSec] });
+  }
+  return out;
+}
+
+/* ------------------------------------------------------------ text utils */
+function toSentences(text) {
+  const out = [];
+  text.split(/\r?\n/).forEach(line => {
+    const l = line.replace(/^[\s•·▪●○◦\-–—*>]+/, '').trim();
+    if (!l) return;
+    l.split(/(?<=[.!?])\s+(?=[A-Z가-힣0-9"(])/).forEach(s => { s = s.trim(); if (s.length >= 6) out.push(s); });
+  });
+  return out;
+}
+const QUANT_RX = /((?<![A-Za-z])\d+(\.\d+)?\s?(%|배|명|건|억|만|천|개|곳|위|x\b|k\b|m\b|b\b))|krw|usd|\$\s?\d|₩|\btop\s?\d|상위\s?\d/i;
+const RANGE_RX = /((?:19|20)\d{2})(?:\s*[.\-/년]\s*(\d{1,2})\s*월?)?\s*(?:~|–|—|-|to|부터)\s*(?:((?:19|20)\d{2})(?:\s*[.\-/년]\s*(\d{1,2})\s*월?)?|(present|current|now|today|현재|재직\s*중))/gi;
+const fmtYM = i => `${Math.floor(i / 12)}.${String(i % 12 + 1).padStart(2, '0')}`;
+
+function extractYearsJD(lines) {
+  let y = 0;
+  const rxs = [/(?<![\d,.])(\d{1,2})\s*\+?\s*(?:years?|yrs?)/gi, /(?<![\d,.])(\d{1,2})\s*년\s*(?:이상|차)/g, /경력\s*(\d{1,2})\s*년/g];
+  for (const { text } of lines) for (const rx of rxs) { rx.lastIndex = 0; let m; while ((m = rx.exec(text))) { const v = +m[1]; if (v > 0 && v <= 20) y = Math.max(y, v); } }
+  return y;
+}
+function extractCareer(resume) {
+  const now = new Date(); const nowIdx = now.getFullYear() * 12 + now.getMonth();
+  const ivs = [];
+  resume.split(/\r?\n/).forEach(line => {
+    RANGE_RX.lastIndex = 0; let m;
+    while ((m = RANGE_RX.exec(line))) {
+      const s = (+m[1]) * 12 + ((m[2] ? +m[2] : 1) - 1);
+      const ongoing = !!m[5];
+      const e = ongoing ? nowIdx + 1 : (+m[3]) * 12 + (m[4] ? +m[4] : 12);
+      if (e > s && e - s < 600) ivs.push({ s, e, ongoing, line: line.replace(/^[\s•·\-*]+/, '').trim() });
+    }
+  });
+  const sorted = [...ivs].sort((a, b) => a.s - b.s);
+  const merged = [];
+  sorted.forEach(iv => { const last = merged[merged.length - 1]; if (last && iv.s <= last.e) last.e = Math.max(last.e, iv.e); else merged.push({ s: iv.s, e: iv.e }); });
+  const months = merged.reduce((a, iv) => a + (iv.e - iv.s), 0);
+  const gaps = [];
+  for (let i = 1; i < merged.length; i++) { const g = merged[i].s - merged[i - 1].e; if (g >= 6) gaps.push({ months: g, from: fmtYM(merged[i - 1].e), to: fmtYM(merged[i].s - 1) }); }
+  const short = ivs.filter(iv => !iv.ongoing && iv.e - iv.s < 12).map(iv => ({ months: iv.e - iv.s, line: iv.line }));
+  let explicit = 0;
+  const ex = [/(\d{1,2})\s*\+?\s*(?:years?|yrs?)(?:\s+of)?\s+(?:experience|exp)/i, /(?:경력|총)\s*(\d{1,2})\s*년/, /(\d{1,2})\s*년\s*차/];
+  ex.forEach(rx => { const m = rx.exec(resume); if (m) explicit = Math.max(explicit, +m[1]); });
+  const years = Math.max(months / 12, explicit);
+  return { years: Math.round(years * 10) / 10, gaps, short, ranges: ivs.length };
+}
+
+function bestEvidence(matchers, sents) {
+  let best = null, bestScore = -1;
+  for (const s of sents) {
+    const hit = findIn(matchers, s);
+    if (!hit) continue;
+    let sc = 1;
+    if (QUANT_RX.test(s)) sc += 2;
+    if (s.length >= 30 && s.length <= 220) sc += 1;
+    if (sc > bestScore) { bestScore = sc; best = { text: s, idx: hit.idx, len: hit.len }; }
+  }
+  return best;
+}
+
+/* ------------------------------------------------------------------ engine */
+const clamp = (v, a = 0, b = 100) => Math.max(a, Math.min(b, v));
+const SEV_RANK = { high: 3, medium: 2, low: 1 };
+const TYPE_RANK = { missing_req: 9, years: 8, domain: 7, gap: 6, transition: 5, missing_resp: 4, quant: 3, tenure: 2, missing_pref: 1, scope: 0, motivation: 0 };
+
+function analyze(jd, resume) {
+  const lines = parseJD(jd);
+  const sents = toSentences(resume);
+
+  // 1) JD requirements from the competency dictionary
+  const items = [];
+  for (const d of DICT) {
+    let w = 0, sec = null;
+    for (const ln of lines) if (findIn(d.m, ln.text) && ln.w > w) { w = ln.w; sec = ln.sec; }
+    if (!w) continue;
+    const ev = bestEvidence(d.m, sents);
+    items.push({ kind: 'dict', id: d.id, cat: d.cat, w, sec, matched: !!ev, evidence: ev });
+  }
+  // 2) JD-specific acronyms / tools not in the dictionary (e.g. MEDDIC, OKR)
+  const extras = new Map();
+  for (const ln of lines) {
+    const rx = /\b([A-Z][A-Z0-9&]{1,6})s?\b/g; let m;
+    while ((m = rx.exec(ln.text))) {
+      const term = m[1];
+      if (ACRONYM_STOP.has(term) || /^\d/.test(term)) continue;
+      if (DICT.some(d => findIn(d.m, term))) continue;
+      const prev = extras.get(term);
+      if (!prev || prev.w < ln.w * 0.6) extras.set(term, { w: ln.w * 0.6, sec: ln.sec });
+    }
+  }
+  const extraItems = [...extras.entries()].slice(0, 8).map(([term, v]) => {
+    const mm = [mkMatcher(term)];
+    const ev = bestEvidence(mm, sents);
+    return { kind: 'extra', id: 'x_' + term, term, cat: 'hard', w: v.w, sec: v.sec, matched: !!ev, evidence: ev };
+  });
+  const all = [...items, ...extraItems];
+
+  // 3) Experience
+  const jdYears = extractYearsJD(lines);
+  const career = extractCareer(resume);
+  const resYears = career.years;
+  const yearsRatio = jdYears ? clamp(resYears / jdYears, 0, 1) : (resYears > 0 ? 1 : 0.7);
+
+  // 4) Scores
+  const ratio = (arr, fallback) => { const tot = arr.reduce((a, x) => a + x.w, 0); return tot ? arr.filter(x => x.matched).reduce((a, x) => a + x.w, 0) / tot : fallback; };
+  const hard = all.filter(x => x.cat === 'hard');
+  const domain = items.filter(x => x.cat === 'domain');
+  const soft = items.filter(x => x.cat === 'soft');
+  const hardR = ratio(hard, 0.5);
+  const domR = ratio(domain, 0.7);
+  const softR = ratio(soft, 0.7);
+
+  const resumeHas = id => !!findIn(DMAP[id].m, resume);
+  const quantCount = sents.filter(s => QUANT_RX.test(s)).length;
+  const signals = (resumeHas('leadership') ? 0.35 : 0) + (resumeHas('growth') ? 0.25 : 0) + (quantCount >= 3 ? 0.4 : quantCount >= 1 ? 0.2 : 0);
+
+  const core = Math.round(clamp(100 * (0.8 * Math.pow(hardR, 0.9) + 0.2 * yearsRatio)));
+  const dom = Math.round(clamp(100 * Math.pow(domR, 0.9)));
+  const sft = Math.round(clamp(100 * (0.6 * softR + 0.4 * signals)));
+
+  const CAP = 97; // no résumé is a perfect match on paper
+  const [coreC, domC, sftC] = [Math.min(core, CAP), Math.min(dom, CAP), Math.min(sft, CAP)];
+
+  // 5) Red flags
+  const flags = [];
+  const domainItems = domain;
+  const noDomain = domainItems.length > 0 && domainItems.every(x => !x.matched);
+  const missing = all.filter(x => !x.matched && !(noDomain && x.cat === 'domain'));
+  const grp = (pred) => missing.filter(pred).sort((a, b) => b.w - a.w).slice(0, 3);
+  const mReq = grp(x => x.sec === 'req');
+  const mResp = grp(x => x.sec === 'resp' || x.sec === 'none');
+  const mPref = grp(x => x.sec === 'pref' || x.sec === 'about');
+  if (mReq.length) flags.push({ type: 'missing_req', sev: 'high', refs: mReq });
+  if (jdYears && resYears < jdYears) flags.push({ type: 'years', sev: jdYears - resYears >= 2 ? 'high' : 'medium', jdYears, resYears });
+  if (noDomain) flags.push({ type: 'domain', sev: 'high', refs: domainItems.slice(0, 2) });
+  if (career.gaps.length) { const g = [...career.gaps].sort((a, b) => b.months - a.months)[0]; flags.push({ type: 'gap', sev: 'medium', ...g }); }
+  const jdDomainIds = new Set(domainItems.map(x => x.id));
+  const fromDomains = TRANSITION_DOMAINS.filter(id => !jdDomainIds.has(id) && resumeHas(id));
+  if (fromDomains.length && domainItems.length) flags.push({ type: 'transition', sev: 'medium', domains: fromDomains.slice(0, 1) });
+  if (mResp.length) flags.push({ type: 'missing_resp', sev: 'medium', refs: mResp });
+  if (quantCount < 2) flags.push({ type: 'quant', sev: 'medium' });
+  if (career.short.length) flags.push({ type: 'tenure', sev: 'low', ...career.short[0] });
+  if (mPref.length) flags.push({ type: 'missing_pref', sev: 'low', refs: mPref });
+  flags.sort((a, b) => (SEV_RANK[b.sev] - SEV_RANK[a.sev]) || (TYPE_RANK[b.type] - TYPE_RANK[a.type]));
+  const topFlags = flags.slice(0, 3);
+  if (topFlags.length < 2) topFlags.push({ type: 'scope', sev: 'low' });
+  if (topFlags.length < 2) topFlags.push({ type: 'motivation', sev: 'low' });
+
+  const penalty = topFlags.reduce((a, f) => a + (f.sev === 'high' ? 4 : f.sev === 'medium' ? 2 : 0), 0);
+  const overall = Math.round(clamp(0.5 * coreC + 0.25 * domC + 0.25 * sftC - penalty));
+  const rec = overall >= 85 ? 'strong' : overall >= 65 ? 'proceed' : 'hold';
+
+  // 6) Strengths — highest-weight requirements met, each with a distinct resume quote
+  const catOrder = { hard: 0, domain: 1, soft: 2 };
+  const GENERIC = new Set(['b2b_sales', 'saas', 'english', 'results']);
+  const sScore = x => x.w + (QUANT_RX.test(x.evidence.text) ? 0.6 : 0) + (DEEP[x.id] ? 0.3 : 0) - (GENERIC.has(x.id) ? 0.5 : 0);
+  const matchedSorted = all.filter(x => x.matched).sort((a, b) => (sScore(b) - sScore(a)) || (catOrder[a.cat] - catOrder[b.cat]));
+  const used = new Set(); const strengths = [];
+  for (const x of matchedSorted) { if (strengths.length >= 3) break; if (used.has(x.evidence.text)) continue; used.add(x.evidence.text); strengths.push({ kind: 'item', ref: x }); }
+  if (strengths.length < 3 && jdYears && resYears >= jdYears) strengths.push({ kind: 'years', jdYears, resYears });
+
+  // 7) Structured interview plan (5 STAR questions)
+  const qs = [];
+  if (strengths[0] && strengths[0].kind === 'item') qs.push({ type: 'deep', ref: strengths[0].ref });
+  topFlags.forEach(f => qs.push({ type: 'flag', flag: f }));
+  const softOrder = ['leadership', 'collaboration', 'ownership', 'adaptability', 'communication', 'customer', 'results'];
+  const softPick = softOrder.find(id => soft.some(x => x.id === id)) || 'collaboration';
+  qs.push({ type: 'soft', id: softPick });
+  if (qs.length < 5 && strengths[1] && strengths[1].kind === 'item') qs.push({ type: 'deep', ref: strengths[1].ref });
+  if (qs.length < 5) qs.push({ type: 'soft', id: 'growth' });
+  if (qs.length < 5) qs.push({ type: 'flag', flag: { type: 'motivation', sev: 'low' } });
+
+  const firstLine = t => (t.split(/\r?\n/).map(s => s.trim()).find(Boolean) || '').slice(0, 90);
+  return {
+    roleTitle: firstLine(jd), candidate: firstLine(resume),
+    jdYears, resYears, all, items, extraItems,
+    reqTotal: all.filter(x => x.sec === 'req').length, reqMet: all.filter(x => x.sec === 'req' && x.matched).length,
+    scores: { core: coreC, domain: domC, soft: sftC, overall }, rec, strengths, flags: topFlags, questions: qs.slice(0, 5), quantCount
+  };
+}
+
+/* --------------------------------------------------------------- i18n text */
+const T = {
+  ko: {
+    tagline: 'JD ↔ 이력서 매칭 · 구조화 면접 가이드',
+    privacy: '브라우저 안에서만 분석 · 외부 전송 없음',
+    inputTitle: '분석 입력', jd: '채용 공고 (JD)', resume: '후보자 이력서',
+    jdPh: '채용 공고 전문을 붙여넣으세요. 주요 업무 / 자격 요건 / 우대 사항 구분이 있으면 가중치를 더 정확히 계산합니다.',
+    resumePh: '후보자 이력서를 붙여넣으세요. 재직 기간(예: 2019.03 ~ 2022.08)이 있으면 경력 연차와 공백을 자동으로 계산합니다.',
+    sample: '샘플 데이터 불러오기', clear: '지우기', run: 'AI 매칭 분석 & 면접 질문 생성', running: '분석 중…',
+    outLang: '결과 언어', chars: '자',
+    emptyTitle: 'JD와 이력서를 넣고 분석을 실행하세요',
+    emptyBody: '샘플 데이터 불러오기를 누르면 B2B 핀테크 Account Executive 시나리오로 바로 체험할 수 있습니다.',
+    needBoth: 'JD와 이력서를 모두 입력해 주세요.',
+    overall: '종합 매칭 점수', role: '포지션', cand: '후보자',
+    rec: { strong: 'Strong Hire · 적극 추천', proceed: 'Proceed to Interview · 면접 진행', hold: 'Hold · 보류' },
+    m_core: '핵심 역량 (Core Skills)', m_core_d: 'JD 하드 스킬·도구 충족률 + 경력 연차',
+    m_domain: '도메인 적합도 (Domain Fit)', m_domain_d: '산업·시장·고객군 경험 일치도',
+    m_soft: '컬처·소프트 스킬', m_soft_d: '리더십, 협업, 성장 잠재력, 성과 근거',
+    years: (r, y) => y ? `경력 약 ${r}년 · 요구 ${y}년+` : `경력 약 ${r}년`,
+    reqLine: (m, n) => n ? `필수 요건 ${n}개 중 ${m}개 근거 확인` : `JD 요구 항목 기준 분석`,
+    coverage: 'JD 키워드 커버리지', matched: '근거 있음', missingL: '근거 없음',
+    sec: { req: '필수', resp: '주요 업무', pref: '우대', about: '회사 소개', none: '공고' },
+    strengths: '핵심 강점', strengthsSub: 'JD 요구사항 · 이력서 근거 문장',
+    yearsStrength: (r, y) => `경력 요건 충족 (요구 ${y}년+ / 확인 ${r}년)`,
+    yearsEv: '이력서의 재직 기간을 합산한 결과입니다.',
+    flags: '확인이 필요한 리스크', flagsSub: '면접에서 검증할 항목',
+    sevL: { high: '높음', medium: '중간', low: '낮음' },
+    questions: 'STAR 구조화 면접 질문', questionsSub: '강점 검증 · 리스크 확인 · 컬처 핏',
+    look: '질문 의도', q: '핵심 질문', follow: '꼬리 질문',
+    copy: 'Hiring Manager 브리프 복사', copied: '클립보드에 복사했습니다', copyFail: '자동 복사가 막혀 있습니다. 아래 텍스트를 선택해 복사하세요.',
+    preview: '브리프 미리보기', hidePreview: '미리보기 닫기',
+    method: '분석 방식: 역량 사전(하드·도메인·소프트 40여 개) + JD 섹션 가중치(필수 1.5 / 업무 1.0 / 우대 0.6) + 경력 기간 파싱. 결과는 면접 준비를 돕는 참고 자료이며 채용 결정은 면접관의 판단으로 내립니다.',
+    footerRole: 'Senior HR & Talent Acquisition Partner'
+  },
+  en: {
+    tagline: 'JD ↔ Resume matching · Structured interview guide',
+    privacy: 'Runs in your browser · No data leaves this page',
+    inputTitle: 'Inputs', jd: 'Job description (JD)', resume: 'Candidate resume',
+    jdPh: 'Paste the full job description. Headings such as Responsibilities / Requirements / Nice to have make the weighting more precise.',
+    resumePh: 'Paste the candidate resume. Date ranges (e.g. 2019.03 – 2022.08) let the engine compute total experience and gaps.',
+    sample: 'Load Sample Data', clear: 'Clear', run: 'Run AI Match Analysis & Interview Questions', running: 'Analyzing…',
+    outLang: 'Output language', chars: 'chars',
+    emptyTitle: 'Add a JD and a resume, then run the analysis',
+    emptyBody: 'Load Sample Data fills a B2B fintech Account Executive scenario so you can try it right away.',
+    needBoth: 'Please provide both a JD and a resume.',
+    overall: 'Overall match score', role: 'Role', cand: 'Candidate',
+    rec: { strong: 'Strong Hire', proceed: 'Proceed to Interview', hold: 'Hold' },
+    m_core: 'Core Skills', m_core_d: 'JD hard skills & tools covered + years of experience',
+    m_domain: 'Domain Fit', m_domain_d: 'Industry, market and customer-segment overlap',
+    m_soft: 'Culture & Soft Skills', m_soft_d: 'Leadership, collaboration, growth potential, evidence of results',
+    years: (r, y) => y ? `~${r} yrs experience · ${y}+ required` : `~${r} yrs experience`,
+    reqLine: (m, n) => n ? `${m} of ${n} required items evidenced` : `Scored against all JD items`,
+    coverage: 'JD keyword coverage', matched: 'Evidenced', missingL: 'Not found',
+    sec: { req: 'Required', resp: 'Responsibility', pref: 'Preferred', about: 'Company', none: 'JD' },
+    strengths: 'Key strengths', strengthsSub: 'JD requirement · supporting resume line',
+    yearsStrength: (r, y) => `Meets experience bar (${y}+ required / ${r} found)`,
+    yearsEv: 'Computed from the employment date ranges in the resume.',
+    flags: 'Red flags & gaps', flagsSub: 'Verify in the interview',
+    sevL: { high: 'High', medium: 'Medium', low: 'Low' },
+    questions: 'STAR structured interview questions', questionsSub: 'Validate strengths · probe risks · culture fit',
+    look: 'Question intent', q: 'Core question', follow: 'Follow-up',
+    copy: 'Copy Hiring Manager Brief', copied: 'Copied to clipboard', copyFail: 'Clipboard access is blocked here. Select the text below and copy it.',
+    preview: 'Preview brief', hidePreview: 'Hide preview',
+    method: 'Method: competency dictionary (40+ hard, domain and soft skills) + JD section weights (Required 1.5 / Responsibilities 1.0 / Preferred 0.6) + employment-date parsing. Results support interview preparation; hiring decisions stay with the interviewers.',
+    footerRole: 'Senior HR & Talent Acquisition Partner'
+  }
+};
+
+const labelOf = (ref, lang) => ref.kind === 'extra' ? ref.term : DMAP[ref.id][lang];
+const joinL = (refs, lang) => refs.map(r => labelOf(r, lang)).join(lang === 'ko' ? ', ' : ', ');
+const clip = (s, n = 70) => { s = s.replace(/[.。]\s*$/, ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+
+function flagText(f, lang) {
+  const ko = lang === 'ko';
+  switch (f.type) {
+    case 'missing_req': return ko
+      ? { title: '필수 요건 근거 부족', body: `${joinL(f.refs, lang)} 관련 경험이 이력서에서 확인되지 않습니다. 실제 경험이 있는지, 유사 경험으로 대체할 수 있는지 확인하세요.` }
+      : { title: 'Required items not evidenced', body: `No resume evidence for ${joinL(f.refs, lang)}. Check whether the candidate has hands-on experience or a transferable equivalent.` };
+    case 'missing_resp': return ko
+      ? { title: '주요 업무 관련 근거 부족', body: `${joinL(f.refs, lang)} 경험이 명시되어 있지 않습니다. 실제 담당 범위를 구체적으로 물어보세요.` }
+      : { title: 'Core responsibilities not shown', body: `${joinL(f.refs, lang)} is not stated in the resume. Ask about the actual scope the candidate owned.` };
+    case 'missing_pref': return ko
+      ? { title: '우대 사항 미충족', body: `${joinL(f.refs, lang)} 경험이 보이지 않습니다. 필수는 아니지만 온보딩 기간에 영향을 줄 수 있습니다.` }
+      : { title: 'Preferred items missing', body: `No sign of ${joinL(f.refs, lang)}. Not a blocker, but it may lengthen ramp-up.` };
+    case 'years': return ko
+      ? { title: '경력 연차 부족 가능성', body: `공고는 ${f.jdYears}년 이상을 요구하지만 이력서에서 확인되는 경력은 약 ${f.resYears}년입니다. 경력의 깊이와 난이도로 보완되는지 확인하세요.` }
+      : { title: 'Possible experience shortfall', body: `The JD asks for ${f.jdYears}+ years; the resume shows about ${f.resYears}. Check whether depth and complexity of work compensate.` };
+    case 'domain': return ko
+      ? { title: '도메인 경험 불명확', body: `${joinL(f.refs, lang)} 관련 경험이 보이지 않습니다. 산업 이해도와 학습 계획을 확인하세요.` }
+      : { title: 'Domain experience unclear', body: `No evidence of ${joinL(f.refs, lang)}. Probe industry understanding and the plan to ramp up.` };
+    case 'gap': return ko
+      ? { title: `경력 공백 ${f.months}개월`, body: `${f.from} ~ ${f.to} 사이에 재직 기록이 없습니다. 공백 사유와 그 기간의 활동이 직무와 어떻게 연결되는지 확인하세요.` }
+      : { title: `${f.months}-month employment gap`, body: `No employment recorded between ${f.from} and ${f.to}. Ask what the candidate did and how it connects to this role.` };
+    case 'transition': {
+      const d = f.domains.map(id => DMAP[id][lang]).join(', ');
+      return ko
+        ? { title: '커리어 전환 이력', body: `${d} 분야에서 전환한 경력이 있습니다. 전환 동기와, 이 역할로 옮겨올 수 있는 역량을 근거와 함께 확인하세요.` }
+        : { title: 'Career transition', body: `Background includes ${d}. Confirm the reason for the move and which skills transfer, with evidence.` };
+    }
+    case 'quant': return ko
+      ? { title: '성과 수치 부족', body: '이력서에 규모·비율·기간 같은 정량 근거가 적습니다. 본인의 기여를 수치로 설명할 수 있는지 확인하세요.' }
+      : { title: 'Few quantified results', body: 'The resume has little hard evidence (volume, %, time). Check whether the candidate can quantify their own impact.' };
+    case 'tenure': return ko
+      ? { title: `짧은 재직 기간 (${f.months}개월)`, body: `"${clip(f.line, 60)}" 재직 기간이 1년 미만입니다. 입사·퇴사 결정의 근거를 확인하세요.` }
+      : { title: `Short tenure (${f.months} months)`, body: `"${clip(f.line, 60)}" lasted under a year. Ask about the reasons for joining and leaving.` };
+    case 'scope': return ko
+      ? { title: '개인 기여도 확인 필요', body: '팀 성과와 본인 성과가 섞여 있을 수 있습니다. 본인이 직접 한 일을 분리해 질문하세요.' }
+      : { title: 'Individual contribution unclear', body: 'Team and individual results may be blended. Separate what the candidate personally did.' };
+    default: return ko
+      ? { title: '지원 동기 확인', body: '이 포지션과 회사를 선택한 이유가 커리어 방향과 일관적인지 확인하세요.' }
+      : { title: 'Motivation for the move', body: 'Check that the reason for choosing this role fits the candidate’s career direction.' };
+  }
+}
+
+/* STAR question templates. Each returns { comp, look, q, follow } */
+const DEEP = {
+  quota: {
+    ko: L => ({ q: '목표 대비 가장 크게 초과 달성한 분기나 연도를 하나 골라 주세요. 당시 목표 규모와 파이프라인 상황(S/T), 직접 바꾼 영업 활동(A), 최종 달성률(R)을 순서대로 설명해 주세요.', look: '목표 설정 방식(분모)을 알고 있는지, 신규·기존 딜 구성을 구분하는지, 운이 아닌 반복 가능한 활동 지표(미팅 수, 단계별 전환율)로 설명하는지', follow: '반대로 목표에 미달했던 분기에는 원인이 무엇이었고, 그 뒤 어떤 습관을 바꾸셨나요?' }),
+    en: L => ({ q: 'Pick the quarter or year where you most exceeded quota. Walk me through the target and pipeline you started with (S/T), what you changed in your activity (A), and your final attainment (R).', look: 'Knows how the quota was set, separates new vs. expansion revenue, explains results with repeatable activity metrics (meetings, stage conversion) rather than luck', follow: 'Tell me about a quarter you missed. What caused it and what did you change afterwards?' })
+  },
+  new_biz: {
+    ko: L => ({ q: '전혀 관계가 없던 신규 고객을 처음 접촉해 계약까지 이끈 사례를 하나 들어 주세요. 타깃을 고른 기준(S/T), 첫 미팅을 만든 채널과 메시지(A), 계약 규모와 리드타임(R)은 어땠나요?', look: 'ICP를 데이터로 정의하는지, 채널별 전환율을 알고 있는지, 거절 이후 재접근 전략이 있는지', follow: '우리 ICP에서 첫 30일 동안 미팅을 만든다면 어떤 계정 10곳부터 보시겠어요? 이유는?' }),
+    en: L => ({ q: 'Tell me about a net-new logo you sourced from zero and closed. How did you choose the target (S/T), which channel and message got the first meeting (A), and what were the deal size and cycle length (R)?', look: 'Defines the ICP with data, knows conversion by channel, has a plan for re-engaging after a no', follow: 'If you started here tomorrow, which 10 accounts in our ICP would you go after first, and why?' })
+  },
+  negotiation: {
+    ko: L => ({ q: '가격이나 계약 조건에서 고객과 크게 부딪친 협상을 설명해 주세요. 고객의 요구(S/T), 준비한 협상 카드와 양보 한도(A), 최종 조건(R)은 무엇이었나요?', look: '할인 외 협상 레버(계약 기간, 범위, 지급 조건) 활용, 법무·재무 내부 승인 조율, 명확한 Walk-away 기준', follow: '그 딜을 다시 협상한다면 무엇을 더 일찍 확보하시겠어요?' }),
+    en: L => ({ q: 'Describe a negotiation where you and the customer were far apart on price or terms. What did they ask for (S/T), what levers and limits did you prepare (A), and where did it land (R)?', look: 'Uses levers beyond discount (term, scope, payment), coordinates legal/finance approvals, has a clear walk-away point', follow: 'If you renegotiated that deal today, what would you secure earlier?' })
+  },
+  pipeline: {
+    ko: L => ({ q: '분기 포캐스트가 크게 빗나갈 뻔했던 상황을 설명해 주세요. 파이프라인을 어떻게 점검하고 조정했는지(A), 최종 정확도는 어땠는지(R) 말씀해 주세요.', look: '단계별 전환율·딜 에이징 같은 지표 활용, CRM 데이터 관리 습관, 리스크 딜을 조기에 공유하는 태도', follow: 'Commit과 Best case를 나누는 본인만의 기준은 무엇인가요?' }),
+    en: L => ({ q: 'Tell me about a quarter when your forecast was at risk. How did you inspect and adjust the pipeline (A), and how accurate was the final call (R)?', look: 'Uses stage conversion and deal aging, keeps CRM hygiene, flags risky deals early', follow: 'What is your personal rule for separating Commit from Best case?' })
+  },
+  crm: {
+    ko: L => ({ q: 'Salesforce나 HubSpot 같은 CRM 데이터를 활용해 본인이나 팀의 영업 방식을 바꾼 경험을 설명해 주세요.', look: '리포트·대시보드를 직접 만드는지, 데이터로 의사결정을 바꾼 구체적 사례가 있는지', follow: 'CRM에 일부러 입력하지 않는 정보가 있다면 무엇이고, 왜인가요?' }),
+    en: L => ({ q: 'Give an example where you used CRM data (Salesforce, HubSpot) to change how you or your team sold.', look: 'Builds own reports/dashboards, can name a decision that changed because of the data', follow: 'Is there information you deliberately keep out of the CRM? Why?' })
+  },
+  account_mgmt: {
+    ko: L => ({ q: '기존 고객에서 업셀이나 갱신 매출을 키운 사례를 설명해 주세요. 확장 기회를 어떻게 발견했고(S/T), 무엇을 제안했으며(A), 매출이 얼마나 늘었나요(R)?', look: '고객 사용 데이터와 성공 지표에 기반한 제안, CS팀과의 협업, 이탈 신호를 미리 잡는 방법', follow: '갱신을 놓친 고객이 있었다면 원인은 무엇이었나요?' }),
+    en: L => ({ q: 'Tell me about growing an existing account through upsell or renewal. How did you spot the opportunity (S/T), what did you propose (A), and how much did revenue grow (R)?', look: 'Expansion grounded in usage and success metrics, partnership with CS, early detection of churn signals', follow: 'Have you lost a renewal? What happened?' })
+  },
+  exec_selling: {
+    ko: L => ({ q: 'CFO 같은 C레벨 의사결정자를 설득해 계약을 이끌어 낸 경험을 설명해 주세요. 그들의 핵심 우려(S/T), 가치를 증명한 방식(A), 결과(R)는?', look: 'ROI·TCO·회수 기간 같은 재무 언어로 가치를 설명하는지, 챔피언과 최종 결정권자를 구분하는지', follow: '현업 챔피언은 찬성했는데 CFO가 반대한다면 어떻게 하시겠어요?' }),
+    en: L => ({ q: 'Describe winning over a CFO or other C-level buyer. What was their main concern (S/T), how did you prove value (A), and what was the outcome (R)?', look: 'Speaks finance (ROI, TCO, payback), distinguishes champion from economic buyer', follow: 'Your champion is in, but the CFO says no. What do you do next?' })
+  },
+  demo: {
+    ko: L => ({ q: '고객 니즈가 불분명한 상태에서 디스커버리 미팅과 데모를 진행한 사례를 설명해 주세요. 어떤 질문으로 문제를 좁혔고(A), 데모를 어떻게 바꿨으며, 결과는 어땠나요(R)?', look: '질문 설계 능력, 고객의 문제에 맞춰 데모 순서를 재구성하는지, 다음 단계를 명확히 합의하는지', follow: '데모 뒤 고객 반응이 미지근했을 때 다음 액션은 무엇이었나요?' }),
+    en: L => ({ q: 'Walk me through a discovery call and demo where the customer’s need was unclear. Which questions narrowed it down (A), how did you adapt the demo, and what was the result (R)?', look: 'Strong question design, tailors the demo to the customer’s problem, secures a clear next step', follow: 'The response after the demo was lukewarm. What did you do next?' })
+  },
+  consultative: {
+    ko: L => ({ q: 'SPIN이나 MEDDIC 같은 영업 방법론을 실제 딜에 적용한 사례를 설명해 주세요. 단계별로 어떤 정보를 확보했나요?', look: '용어 암기가 아니라 딜 단계마다 확보한 정보(Pain, 결정 기준, 결정 프로세스)를 구체적으로 말하는지', follow: '방법론이 맞지 않았던 딜도 있었나요? 어떻게 조정하셨나요?' }),
+    en: L => ({ q: 'Tell me about a deal where you applied a sales methodology such as SPIN or MEDDIC. What did you learn at each stage?', look: 'Concrete information captured per stage (pain, decision criteria, process), not just vocabulary', follow: 'Was there a deal where the methodology did not fit? How did you adapt?' })
+  },
+  recruiting: {
+    ko: L => ({ q: '채용이 어려웠던 포지션을 성공적으로 채운 사례를 설명해 주세요. 시장 상황(S), 목표(T), 소싱·평가 전략(A), 결과(R: 소요 기간, 합격률, 입사 후 성과)는?', look: '소싱 채널별 데이터, 하이어링 매니저와 평가 기준을 맞추는 방식', follow: '같은 포지션을 지금 다시 연다면 무엇을 바꾸시겠어요?' }),
+    en: L => ({ q: 'Tell me about a hard-to-fill role you closed. Market context (S), goal (T), sourcing and assessment strategy (A), and results (R: time-to-fill, pass-through, quality of hire)?', look: 'Channel-level data, how they align assessment criteria with the hiring manager', follow: 'If you reopened that role today, what would you change?' })
+  }
+};
+function deepQ(ref, lang) {
+  const L = labelOf(ref, lang);
+  const ev = ref.evidence ? clip(ref.evidence.text, 80) : '';
+  const tpl = ref.kind === 'dict' && DEEP[ref.id];
+  const comp = lang === 'ko' ? `강점 검증: ${L}` : `Validate strength: ${L}`;
+  if (tpl) return { comp, ...tpl[lang](L) };
+  return lang === 'ko'
+    ? { comp, q: `이력서에 "${ev}"라고 쓰셨습니다. 이 성과의 상황(S)과 맡은 과제(T)를 먼저 설명하시고, 직접 한 행동(A)과 결과(R)를 숫자로 말씀해 주세요.`, look: `팀 성과와 본인 기여를 구분하는지, 결과를 수치와 기간으로 설명하는지, ${L} 역량을 반복 가능한 방법으로 이야기하는지`, follow: '같은 결과를 우리 회사 환경에서 다시 만들려면 첫 90일 동안 무엇을 다르게 하시겠어요?' }
+    : { comp, q: `Your resume says "${ev}". Set the scene (S) and your task (T), then tell me exactly what you did (A) and the measurable result (R).`, look: `Separates personal contribution from the team’s, quantifies outcome and timeframe, describes ${L} as a repeatable approach`, follow: 'To repeat that result here, what would you do differently in your first 90 days?' };
+}
+const SOFTQ = {
+  leadership: {
+    ko: { comp: '리더십·코칭', q: '공식 권한 없이 동료나 주니어의 성과를 끌어올린 경험을 설명해 주세요. 상대의 상황(S), 본인의 목표(T), 구체적인 코칭 방법(A), 그 사람의 변화(R)는?', look: '코칭 방법이 구체적인지, 상대의 성장을 사건이나 수치로 보여주는지, 공을 나누는 태도', follow: '코칭이 통하지 않았던 사람이 있었나요? 어떻게 대응하셨나요?' },
+    en: { comp: 'Leadership & coaching', q: 'Tell me about raising a peer’s or junior’s performance without formal authority. Their situation (S), your goal (T), how you coached (A), and how they changed (R)?', look: 'Specific coaching methods, shows the other person’s growth with events or numbers, shares credit', follow: 'Was there someone your coaching did not work for? What did you do?' }
+  },
+  collaboration: {
+    ko: { comp: '유관부서 협업', q: '법무·제품·CS 등 다른 팀과 목표가 충돌했던 딜이나 프로젝트를 설명해 주세요. 충돌 지점(S/T), 조율한 방법(A), 결과(R)는?', look: '상대 팀의 KPI와 제약을 이해하는지, 에스컬레이션 전에 스스로 조율하는지', follow: '그 팀 담당자는 당신을 어떤 동료로 기억할까요?' },
+    en: { comp: 'Cross-functional collaboration', q: 'Describe a deal or project where your goals clashed with another team (legal, product, CS). Where was the conflict (S/T), how did you resolve it (A), and what happened (R)?', look: 'Understands the other team’s KPIs and constraints, resolves before escalating', follow: 'How would that counterpart describe you as a colleague?' }
+  },
+  ownership: {
+    ko: { comp: '주도성·오너십', q: '아무도 맡지 않던 문제를 스스로 맡아 해결한 경험을 설명해 주세요.', look: '문제를 발견한 계기, 스스로 범위를 정하고 끝까지 책임지는지, 결과를 공유하는 방식', follow: '그 일을 하느라 포기한 다른 일은 무엇이었나요?' },
+    en: { comp: 'Ownership & drive', q: 'Tell me about a problem nobody owned that you took on and solved.', look: 'How they spotted it, self-defined scope, follow-through to the end, how results were shared', follow: 'What did you deprioritise to make room for it?' }
+  },
+  adaptability: {
+    ko: { comp: '스타트업 적응력', q: '전략이나 제품, 조직이 갑자기 바뀌어 기존 계획을 버려야 했던 경험을 설명해 주세요.', look: '불확실성 속에서 우선순위를 다시 세우는 속도, 변화에 대한 태도, 팀을 안정시키는 행동', follow: '그때 가장 아쉬웠던 판단은 무엇이었나요?' },
+    en: { comp: 'Startup adaptability', q: 'Describe a time strategy, product or org changed suddenly and you had to drop your plan.', look: 'Speed of re-prioritising under ambiguity, attitude toward change, actions that steadied others', follow: 'Which call from that period would you make differently?' }
+  },
+  communication: {
+    ko: { comp: '이해관계자 커뮤니케이션', q: '이해관계자마다 기대가 달랐던 상황에서 메시지를 조율해 합의를 끌어낸 경험을 설명해 주세요.', look: '대상별로 메시지를 다르게 설계하는지, 나쁜 소식을 전하는 방식', follow: '합의에 실패했다면 무엇을 바꿨어야 했을까요?' },
+    en: { comp: 'Stakeholder communication', q: 'Tell me about aligning stakeholders with different expectations on one decision.', look: 'Tailors the message per audience, how they deliver bad news', follow: 'If alignment had failed, what would you have changed?' }
+  },
+  customer: {
+    ko: { comp: '고객 중심 사고', q: '단기 매출보다 고객의 이익을 우선한 결정을 내린 경험을 설명해 주세요.', look: '장기 관계를 위한 판단 근거, 내부 설득 방식', follow: '그 결정이 이후 매출에 어떤 영향을 줬나요?' },
+    en: { comp: 'Customer centricity', q: 'Describe a decision where you put the customer’s interest ahead of short-term revenue.', look: 'Reasoning for the long-term relationship, how they persuaded internally', follow: 'How did that decision affect revenue later?' }
+  },
+  results: {
+    ko: { comp: '성과 지향', q: '목표 달성이 어려워 보였던 상황에서 결과를 만들어 낸 경험을 설명해 주세요.', look: '장애물을 구체적으로 분석하는지, 실행 속도와 끈기', follow: '그 경험에서 지금도 쓰는 원칙이 있다면 무엇인가요?' },
+    en: { comp: 'Results orientation', q: 'Tell me about delivering a result when the target looked out of reach.', look: 'Concrete analysis of obstacles, execution speed and persistence', follow: 'What principle from that experience do you still use?' }
+  },
+  growth: {
+    ko: { comp: '학습 민첩성·성장 잠재력', q: '최근 1년 안에 완전히 새로 배워야 했던 지식이나 도구가 있었나요? 어떻게 익혔고(A) 업무 성과로 어떻게 이어졌나요(R)?', look: '스스로 학습 계획을 세우는지, 피드백을 구하는 방식, 배운 것을 팀에 공유하는지', follow: '지금 가장 키우고 싶은 역량과 그 이유는?' },
+    en: { comp: 'Learning agility & growth potential', q: 'What did you have to learn from scratch in the last year? How did you learn it (A) and how did it show up in results (R)?', look: 'Builds own learning plan, seeks feedback, shares learning with the team', follow: 'Which capability do you most want to grow next, and why?' }
+  }
+};
+function flagQ(f, lang) {
+  const ko = lang === 'ko';
+  switch (f.type) {
+    case 'missing_req': case 'missing_resp': case 'missing_pref': {
+      const L = joinL(f.refs, lang);
+      return ko
+        ? { comp: `역량 공백 확인: ${L}`, q: `공고는 ${L} 경험을 요구하지만 이력서에서 직접적인 근거를 찾지 못했습니다. 가장 가까운 경험을 하나 골라 상황·과제·행동·결과 순서로 설명해 주세요.`, look: '직접 해 본 경험과 들어본 지식을 구분해 말하는지, 유사 경험을 어떻게 옮겨 쓰는지, 모르는 부분을 솔직하게 인정하는지', follow: `입사 후 ${L} 역량을 빠르게 갖춰야 한다면 첫 30일 학습 계획을 어떻게 세우시겠어요?` }
+        : { comp: `Gap check: ${L}`, q: `The JD calls for ${L}, but I could not find direct evidence in your resume. Pick your closest experience and walk me through it: situation, task, action, result.`, look: 'Separates hands-on experience from familiarity, shows how adjacent experience transfers, admits gaps honestly', follow: `If you had to get up to speed on ${L} here, what would your first 30-day plan look like?` };
+    }
+    case 'years': return ko
+      ? { comp: '경력 연차 확인', q: `공고는 ${f.jdYears}년 이상을 요구하고 이력서에서 확인되는 경력은 약 ${f.resYears}년입니다. 연차보다 본인의 준비도를 더 잘 보여줄 성과 사례를 하나 들어 주세요.`, look: '경력 대비 업무 범위와 난이도, 성장 속도, 자기 객관화', follow: '부족한 경험을 메우려면 입사 후 누구의 도움이 필요할까요?' }
+      : { comp: 'Experience level', q: `The role asks for ${f.jdYears}+ years and your resume shows about ${f.resYears}. Give me one achievement that shows your readiness better than tenure would.`, look: 'Scope and difficulty relative to tenure, speed of growth, self-awareness', follow: 'Whose support would you need here to close the experience gap?' };
+    case 'domain': {
+      const L = joinL(f.refs, lang);
+      return ko
+        ? { comp: `도메인 이해도: ${L}`, q: `${L} 고객이 우리 같은 솔루션을 도입할 때 가장 크게 우려하는 점은 무엇이라고 보시나요? 비슷한 우려를 해소한 경험이 있다면 STAR로 설명해 주세요.`, look: '도메인 사전 조사 수준, 고객의 언어로 말하는지', follow: '이 산업을 이해하기 위해 지원 전에 무엇을 찾아보셨나요?' }
+        : { comp: `Domain understanding: ${L}`, q: `What do you think worries ${L} customers most when adopting a solution like ours? If you have handled a similar concern, walk me through it using STAR.`, look: 'Depth of pre-interview research, speaks the customer’s language', follow: 'What did you read or do to understand this industry before applying?' };
+    }
+    case 'gap': return ko
+      ? { comp: `경력 공백 확인 (${f.months}개월)`, q: `${f.from}부터 ${f.to}까지 약 ${f.months}개월의 공백이 있습니다. 그때 어떤 판단을 하셨고(S/T), 무엇을 하셨으며(A), 그 시간이 지금 이 포지션 준비에 어떻게 이어졌는지(R) 말씀해 주세요.`, look: '공백 사유를 방어적이지 않게 설명하는지, 그 기간의 학습·활동이 직무와 연결되는지, 복귀 동기가 일관적인지 (건강·가족 등 사적인 사유는 캐묻지 않습니다)', follow: '그 시점으로 돌아간다면 같은 선택을 하시겠어요? 이유는?' }
+      : { comp: `Employment gap (${f.months} months)`, q: `There is a gap of about ${f.months} months between ${f.from} and ${f.to}. What did you decide at that point (S/T), what did you do (A), and how did it prepare you for this role (R)?`, look: 'Explains without defensiveness, activities connect to the role, consistent motivation for returning (do not probe health or family reasons)', follow: 'If you were back at that moment, would you make the same choice? Why?' };
+    case 'transition': {
+      const d = f.domains.map(id => DMAP[id][lang]).join(', ');
+      return ko
+        ? { comp: `커리어 전환: ${d} → 현 포지션`, q: `${d} 분야에서 쌓은 경험 중 이 역할에서 그대로 쓸 수 있는 역량 하나를 골라, 실제 성과 사례로 설명해 주세요.`, look: '전환 이유가 명확하고 일관적인지, 옮겨 쓸 수 있는 역량(고객 이해, 협상, 운영)을 근거로 연결하는지, 새 도메인 학습 속도', follow: '전환 과정에서 가장 어려웠던 점과 그것을 넘은 방법은 무엇이었나요?' }
+        : { comp: `Career transition: ${d} → this role`, q: `Pick one capability from your ${d} experience that carries straight into this role and show it with a real result.`, look: 'Clear, consistent reason for the switch; links transferable skills (customer insight, negotiation, operations) to evidence; speed of learning the new domain', follow: 'What was hardest about the transition, and how did you get past it?' };
+    }
+    case 'quant': return ko
+      ? { comp: '성과의 정량화', q: '가장 자랑스러운 성과 하나를 규모·비율·기간 같은 숫자로 설명해 주세요. 시작점과 결과를 비교해 주시면 좋습니다.', look: '숫자를 자연스럽게 쓰는지, 측정 기준을 알고 있는지, 본인 기여를 분리하는지', follow: '그 숫자를 회사는 어떻게 측정했나요?' }
+      : { comp: 'Quantified impact', q: 'Describe your proudest achievement with numbers: volume, percentage, timeframe. Compare where you started with where you ended.', look: 'Comfortable with numbers, knows how it was measured, separates own contribution', follow: 'How did the company measure that number?' };
+    case 'tenure': return ko
+      ? { comp: '짧은 재직 기간', q: `"${clip(f.line, 50)}" 재직 기간이 ${f.months}개월입니다. 입사 당시 기대(S/T), 실제로 한 일(A), 퇴사를 결정한 근거(R)를 설명해 주세요.`, look: '전 직장을 비난하지 않고 사실 위주로 설명하는지, 같은 일이 반복되지 않을 근거', follow: '이번 포지션에서 같은 상황이 생기면 어떻게 하시겠어요?' }
+      : { comp: 'Short tenure', q: `"${clip(f.line, 50)}" lasted ${f.months} months. What did you expect when you joined (S/T), what did you do (A), and why did you decide to leave (R)?`, look: 'Factual, no blaming the employer; evidence it will not repeat', follow: 'If the same situation came up here, what would you do?' };
+    case 'scope': return ko
+      ? { comp: '개인 기여도', q: '이력서의 대표 성과 하나를 골라 주세요. 팀 전체가 한 일과 본인이 직접 한 일을 나눠서 설명해 주세요.', look: '“우리”와 “나”를 구분하는지, 본인 역할을 과장하지 않는지', follow: '그 프로젝트에서 본인이 빠졌다면 결과가 어떻게 달라졌을까요?' }
+      : { comp: 'Individual contribution', q: 'Pick a headline result from your resume. Split what the team did from what you personally did.', look: 'Distinguishes “we” from “I”, does not overstate own role', follow: 'Had you not been on that project, how would the result have differed?' };
+    default: return ko
+      ? { comp: '지원 동기', q: '여러 선택지 중 이 포지션을 고른 이유를, 지난 커리어 결정 하나와 연결해 설명해 주세요.', look: '커리어 방향의 일관성, 회사와 역할에 대한 사전 이해', follow: '2년 뒤 이 역할에서 무엇을 이뤘다고 말하고 싶으신가요?' }
+      : { comp: 'Motivation', q: 'Why this role among your options? Connect it to one earlier career decision.', look: 'Consistent career direction, prior research on the company and role', follow: 'Two years from now, what do you want to have achieved here?' };
+  }
+}
+function questionText(qd, lang) {
+  if (qd.type === 'deep') return { tag: 'strength', ...deepQ(qd.ref, lang) };
+  if (qd.type === 'soft') return { tag: 'culture', ...SOFTQ[qd.id][lang] };
+  return { tag: 'risk', ...flagQ(qd.flag, lang) };
+}
+
+function buildBrief(r, lang) {
+  const t = T[lang]; const ko = lang === 'ko';
+  const L = [];
+  L.push(ko ? '[TalentMatch AI] Hiring Manager 브리프' : '[TalentMatch AI] Hiring Manager Brief');
+  L.push(`${t.role}: ${r.roleTitle}`);
+  L.push(`${t.cand}: ${r.candidate}`);
+  L.push('');
+  L.push(`${t.overall}: ${r.scores.overall}/100 — ${t.rec[r.rec]}`);
+  L.push(`• ${t.m_core} ${r.scores.core} | ${t.m_domain} ${r.scores.domain} | ${t.m_soft} ${r.scores.soft}`);
+  L.push(`• ${t.years(r.resYears, r.jdYears)} · ${t.reqLine(r.reqMet, r.reqTotal)}`);
+  L.push('');
+  L.push(ko ? '■ 핵심 강점' : '■ Key strengths');
+  r.strengths.forEach((s, i) => {
+    if (s.kind === 'years') L.push(`${i + 1}. ${t.yearsStrength(s.resYears, s.jdYears)}`);
+    else L.push(`${i + 1}. ${labelOf(s.ref, lang)} — "${clip(s.ref.evidence.text, 110)}"`);
+  });
+  L.push('');
+  L.push(ko ? '■ 면접에서 확인할 리스크' : '■ Risks to verify');
+  r.flags.forEach((f, i) => { const ft = flagText(f, lang); L.push(`${i + 1}. [${t.sevL[f.sev]}] ${ft.title} — ${ft.body}`); });
+  L.push('');
+  L.push(ko ? '■ 추천 면접 질문 (STAR)' : '■ Suggested interview questions (STAR)');
+  r.questions.forEach((qd, i) => { const q = questionText(qd, lang); L.push(`${i + 1}. (${q.comp}) ${q.q}`); });
+  L.push('');
+  L.push(ko ? '※ 규칙 기반 로컬 분석 결과로, 최종 판단은 면접을 통해 내립니다.' : '※ Generated by a local rule-based engine. Final decisions are made through interviews.');
+  return L.join('\n');
+}
+
+/* ------------------------------------------------------------- sample data */
+const SAMPLE = {
+  en: {
+    jd: `Account Executive, Enterprise (B2B Fintech) — PayBridge Korea
+Seoul (Hybrid)
+
+About the role
+PayBridge is a B2B payments and spend-management platform used by 1,200+ companies across APAC. We are hiring an Enterprise Account Executive to win new mid-market and enterprise customers in Korea.
+
+What you'll do
+- Own the full sales cycle from prospecting and outbound to negotiation and closing
+- Build and manage a qualified pipeline in Salesforce and deliver accurate monthly forecasts
+- Run discovery meetings and product demos for CFOs, finance teams and other C-level decision makers
+- Partner cross-functionally with Solutions Engineering, Legal and Customer Success
+- Expand existing accounts through upsell and renewal
+
+Requirements
+- 5+ years of B2B SaaS sales experience with a consistent track record of quota attainment
+- Experience selling to finance or treasury teams; fintech or payments background
+- Proven new business hunting and contract negotiation skills
+- Working knowledge of consultative selling frameworks such as MEDDIC or Challenger
+- Business-level English for APAC regional reporting
+
+Nice to have
+- Knowledge of KYC/AML and financial compliance
+- Experience in a fast-paced startup environment
+- Experience coaching or mentoring junior sales reps`,
+    resume: `Jiwoo Han — Senior Account Executive
+jiwoo.han@example.com | Seoul
+
+Summary
+B2B sales professional with 10+ years of experience across hospitality and SaaS. Known for building pipeline from zero and closing multi-year enterprise contracts.
+
+Experience
+Senior Account Executive, Ledgerly (corporate card & expense management startup) | 2022.09 – Present
+- Closed 38 new mid-market accounts, achieving 118% of annual quota in 2023 and 124% in 2024
+- Built a KRW 4.2B outbound pipeline using Salesforce and HubSpot sequences; kept forecast accuracy within 5%
+- Led demos and negotiations with CFOs and finance teams at listed companies, closing a 3-year contract worth KRW 900M
+- Mentored 2 junior SDRs, both promoted to AE within 12 months
+- Collaborated with product and legal to launch a payments integration for enterprise clients, and co-sold APAC regional deals with the Singapore HQ
+
+Account Executive, PeopleCloud (HR SaaS) | 2018.03 – 2021.12
+- Managed 60+ SMB and mid-market accounts; grew upsell revenue 30% through renewals
+- Ran product demos and presentations for HR leaders; ranked top 3 of 15 AEs in 2020
+- Used SPIN selling for discovery and wrote value-based proposals
+
+Career break in 2022
+- Completed a fintech sales certification course and studied payment infrastructure
+
+Hotel Sales Manager, Grand Harbor Hotel (hospitality) | 2016.01 – 2018.02
+- Sold corporate event and accommodation packages to B2B clients; exceeded revenue target by 15%
+
+Education & Skills
+B.A. Business Administration, Yonsei University
+Salesforce, HubSpot, Excel, Notion | English: business fluent (OPIc AL)`
+  },
+  ko: {
+    jd: `엔터프라이즈 Account Executive (B2B 핀테크) — 페이브릿지 코리아
+서울 (하이브리드 근무)
+
+회사 소개
+페이브릿지는 APAC 1,200여 개 기업이 사용하는 B2B 결제·비용관리 플랫폼입니다. 국내 미드마켓·엔터프라이즈 고객을 새로 확보할 Account Executive를 찾고 있습니다.
+
+주요 업무
+- 잠재 고객 발굴(아웃바운드)부터 협상, 계약 체결까지 영업 전 과정을 직접 담당
+- Salesforce로 파이프라인을 관리하고 월간 포캐스트를 정확하게 보고
+- CFO·재무팀 등 C레벨 의사결정자 대상 디스커버리 미팅 및 제품 데모 진행
+- 솔루션 엔지니어, 법무, CS 팀과 긴밀하게 협업
+- 기존 고객의 업셀 및 갱신을 통한 매출 확장
+
+자격 요건
+- B2B SaaS 영업 경력 5년 이상, 꾸준한 목표(쿼터) 달성 이력
+- 재무·회계 조직 대상 영업 경험 또는 핀테크·결제 산업 경험
+- 신규 고객 개척 및 계약 협상 역량
+- MEDDIC, Challenger 등 컨설팅형 영업 방법론 이해
+- APAC 리저널 보고가 가능한 비즈니스 영어
+
+우대 사항
+- KYC/AML 등 금융 규제·컴플라이언스 이해
+- 빠르게 성장하는 스타트업 근무 경험
+- 주니어 영업 담당자 코칭·멘토링 경험`,
+    resume: `한지우 — 시니어 Account Executive
+jiwoo.han@example.com | 서울
+
+요약
+호텔 세일즈와 B2B SaaS 영업을 거친 10년 차 영업 전문가입니다. 0에서 파이프라인을 만들고 다년 엔터프라이즈 계약을 성사시키는 데 강점이 있습니다.
+
+경력
+레저리 (법인카드·비용관리 핀테크 스타트업) | 시니어 Account Executive | 2022.09 ~ 현재
+- 신규 미드마켓 고객 38곳 계약, 연간 목표 대비 2023년 118%, 2024년 124% 달성
+- Salesforce와 HubSpot 시퀀스로 42억 원 규모의 아웃바운드 파이프라인 구축, 포캐스트 오차 5% 이내 유지
+- 상장사 CFO·재무팀 대상 데모와 협상을 리드하여 9억 원 규모 3년 계약 체결
+- 주니어 SDR 2명을 멘토링, 2명 모두 12개월 내 AE로 승진
+- 제품·법무팀과 협업해 엔터프라이즈 고객용 결제 연동 기능 출시, 싱가포르 본사와 APAC 리저널 딜 공동 진행
+
+피플클라우드 (HR SaaS) | Account Executive | 2018.03 ~ 2021.12
+- SMB·미드마켓 고객 60여 곳 관리, 갱신 과정에서 업셀 매출 30% 증대
+- HR 리더 대상 제품 데모와 프레젠테이션 진행, 2020년 AE 15명 중 상위 3위
+- SPIN 기법으로 니즈를 발굴하고 가치 기반 제안서 작성
+
+2022년 커리어 브레이크
+- 핀테크 세일즈 과정을 수료하고 결제 인프라를 학습
+
+그랜드하버 호텔 (호스피탈리티) | 호텔 세일즈 매니저 | 2016.01 ~ 2018.02
+- 기업 고객 대상 행사·숙박 패키지 판매, 매출 목표 15% 초과 달성
+
+학력 및 스킬
+연세대학교 경영학 학사
+Salesforce, HubSpot, Excel, Notion | 영어: 비즈니스 회화 가능 (OPIc AL)`
+  }
+};
+
+/* ------------------------------------------------------------------- UI */
+const tone = v => v >= 85 ? 'var(--good)' : v >= 65 ? 'var(--accent)' : 'var(--warn)';
+const recStyle = { strong: 'bg-goodsoft text-good', proceed: 'bg-accentsoft text-accent', hold: 'bg-warnsoft text-warn' };
+const sevStyle = { high: 'bg-badsoft text-bad', medium: 'bg-warnsoft text-warn', low: 'bg-surface2 text-muted' };
+
+function Icon({ d, cls = 'w-4 h-4' }) {
+  return html`<svg viewBox="0 0 24 24" className=${cls} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">${d.map((p, i) => html`<path key=${i} d=${p} />`)}</svg>`;
+}
+const I = {
+  spark: ['M12 3v4', 'M12 17v4', 'M3 12h4', 'M17 12h4', 'M5.6 5.6l2.8 2.8', 'M15.6 15.6l2.8 2.8', 'M5.6 18.4l2.8-2.8', 'M15.6 8.4l2.8-2.8'],
+  check: ['M20 6L9 17l-5-5'],
+  alert: ['M12 9v4', 'M12 17h.01', 'M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z'],
+  copy: ['M8 8h12v12H8z', 'M4 16V4h12'],
+  lock: ['M6 11h12v10H6z', 'M8 11V7a4 4 0 018 0v4'],
+  doc: ['M14 3H6v18h12V7z', 'M14 3v4h4', 'M9 13h6', 'M9 17h6'],
+  user: ['M20 21a8 8 0 10-16 0', 'M12 11a4 4 0 100-8 4 4 0 000 8z'],
+  chat: ['M21 12a8 8 0 01-11.6 7.1L3 21l1.9-6.4A8 8 0 1121 12z']
+};
+
+/* --------------------------------------------------------- file upload
+   PDF / Word(.docx) / TXT → plain text, read entirely in the browser.
+   Parsers load on first use only (pdf.js, mammoth.js).                   */
+const LIBS = {
+  pdf: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js',
+  pdfWorker: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js',
+  docx: 'https://cdn.jsdelivr.net/npm/mammoth@1.6.0/mammoth.browser.min.js'
+};
+const loadedScripts = {};
+function loadScript(src) {
+  if (!loadedScripts[src]) {
+    loadedScripts[src] = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = src; s.async = true;
+      s.onload = () => resolve();
+      s.onerror = () => { delete loadedScripts[src]; reject(new Error('load')); };
+      document.head.appendChild(s);
+    });
+  }
+  return loadedScripts[src];
+}
+const cleanText = t => t.replace(/\r\n?/g, '\n').replace(/[ \t ]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+
+async function pdfToText(buf) {
+  // Load the worker as a plain script first: pdf.js then runs it on the main thread,
+  // which works inside sandboxed pages that refuse cross-origin Web Workers.
+  await loadScript(LIBS.pdf);
+  await loadScript(LIBS.pdfWorker);
+  const pdfjs = window.pdfjsLib;
+  pdfjs.GlobalWorkerOptions.workerSrc = LIBS.pdfWorker;
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(buf), isEvalSupported: false }).promise;
+  const pages = [];
+  for (let p = 1; p <= doc.numPages; p++) {
+    const page = await doc.getPage(p);
+    const tc = await page.getTextContent();
+    let out = '', lastY = null;
+    for (const it of tc.items) {
+      if (!('str' in it)) continue;
+      const y = it.transform ? Math.round(it.transform[5]) : null;
+      if (lastY !== null && y !== null && Math.abs(y - lastY) > 2 && !out.endsWith('\n')) out += '\n';
+      out += it.str;
+      if (it.hasEOL) out += '\n';
+      lastY = y;
+    }
+    pages.push(out);
+  }
+  return pages.join('\n\n');
+}
+async function docxToText(buf) {
+  await loadScript(LIBS.docx);
+  const res = await window.mammoth.extractRawText({ arrayBuffer: buf });
+  return res.value;
+}
+async function decodeTxt(buf) {
+  const bytes = new Uint8Array(buf);
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(bytes); }
+  catch (e) { try { return new TextDecoder('euc-kr').decode(bytes); } catch (e2) { return new TextDecoder().decode(bytes); } }
+}
+const MAX_FILE_MB = 10;
+async function fileToText(file) {
+  const name = file.name.toLowerCase();
+  const ext = name.includes('.') ? name.split('.').pop() : '';
+  if (file.size > MAX_FILE_MB * 1024 * 1024) throw { code: 'size' };
+  if (['hwp', 'hwpx'].includes(ext)) throw { code: 'hwp' };
+  if (ext === 'doc') throw { code: 'doc' };
+  const buf = await file.arrayBuffer();
+  let text;
+  try {
+    if (ext === 'pdf' || file.type === 'application/pdf') text = await pdfToText(buf);
+    else if (ext === 'docx') text = await docxToText(buf);
+    else if (['txt', 'md', 'text', 'csv', 'rtf', ''].includes(ext) || file.type.startsWith('text/')) text = await decodeTxt(buf);
+    else throw { code: 'type' };
+  } catch (e) {
+    if (e && e.code) throw e;
+    throw { code: e && e.message === 'load' ? 'lib' : 'parse' };
+  }
+  text = cleanText(text || '');
+  if (text.replace(/\s/g, '').length < 20) throw { code: 'empty' };
+  return text;
+}
+
+const UP = {
+  ko: {
+    cta: '파일 업로드', hint: 'PDF · Word(.docx) · TXT, 끌어다 놓기 가능', drop: '여기에 놓으면 불러옵니다',
+    reading: '파일에서 텍스트를 추출하는 중…', ok: (n, c) => `${n} · ${c.toLocaleString()}자 불러옴`,
+    err: {
+      size: `파일이 ${MAX_FILE_MB}MB보다 큽니다.`,
+      hwp: '한글(HWP) 파일은 바로 읽을 수 없습니다. 한글에서 PDF로 저장한 뒤 올려 주세요.',
+      doc: '옛 Word 형식(.doc)은 지원하지 않습니다. .docx 또는 PDF로 저장한 뒤 올려 주세요.',
+      type: 'PDF, Word(.docx), TXT 파일만 올릴 수 있습니다.',
+      empty: '파일에서 글자를 찾지 못했습니다. 스캔한 이미지 PDF일 수 있습니다. 텍스트를 직접 붙여넣어 주세요.',
+      lib: '파일 해석 도구를 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.',
+      parse: '파일을 읽는 중 문제가 생겼습니다. 암호가 걸려 있거나 손상된 파일일 수 있습니다.'
+    }
+  },
+  en: {
+    cta: 'Upload file', hint: 'PDF · Word (.docx) · TXT, or drag and drop', drop: 'Drop to load this file',
+    reading: 'Extracting text from the file…', ok: (n, c) => `${n} · ${c.toLocaleString()} chars loaded`,
+    err: {
+      size: `The file is larger than ${MAX_FILE_MB} MB.`,
+      hwp: 'HWP files cannot be read directly. Save it as PDF in Hangul, then upload it.',
+      doc: 'The old Word format (.doc) is not supported. Save it as .docx or PDF, then upload it.',
+      type: 'Only PDF, Word (.docx) and TXT files are supported.',
+      empty: 'No text was found in the file. It may be a scanned image PDF. Paste the text instead.',
+      lib: 'The file reader could not load. Check your internet connection and try again.',
+      parse: 'The file could not be read. It may be password-protected or damaged.'
+    }
+  }
+};
+
+function FileSlot({ id, lang, onText }) {
+  const u = UP[lang];
+  const [status, setStatus] = useState(null); // {kind:'busy'|'ok'|'err', name, chars, code}
+  const [over, setOver] = useState(false);
+  const inputRef = useRef(null);
+  const handle = async (file) => {
+    if (!file) return;
+    setStatus({ kind: 'busy', name: file.name });
+    try {
+      const text = await fileToText(file);
+      onText(text);
+      setStatus({ kind: 'ok', name: file.name, chars: text.length });
+    } catch (e) {
+      setStatus({ kind: 'err', name: file.name, code: (e && e.code) || 'parse' });
+    }
+  };
+  const onDrop = e => { e.preventDefault(); setOver(false); const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; handle(f); };
+  const msg = status && (status.kind === 'busy' ? u.reading : status.kind === 'ok' ? u.ok(status.name, status.chars) : u.err[status.code]);
+  const msgCls = !status ? '' : status.kind === 'err' ? 'text-bad' : status.kind === 'ok' ? 'text-good' : 'text-muted';
+  return html`
+    <div className="flex flex-col gap-1.5">
+      <div onDragOver=${e => { e.preventDefault(); setOver(true); }} onDragLeave=${() => setOver(false)} onDrop=${onDrop}
+        className=${'flex items-center gap-3 flex-wrap rounded-lg border border-dashed px-3 py-2.5 transition-colors ' + (over ? 'border-accent bg-accentsoft' : 'border-line bg-surface2')}>
+        <input ref=${inputRef} id=${id} type="file" className="sr-only" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain"
+          onChange=${e => { handle(e.target.files && e.target.files[0]); e.target.value = ''; }} />
+        <button type="button" onClick=${() => inputRef.current && inputRef.current.click()} disabled=${status && status.kind === 'busy'}
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-surface border border-line text-sm font-semibold text-accent hover:bg-accentsoft disabled:opacity-60">
+          ${status && status.kind === 'busy'
+            ? html`<span className="spin inline-block w-3.5 h-3.5 border-2 border-current border-t-transparent rounded-full"></span>`
+            : html`<${Icon} d=${['M12 16V4', 'M7 9l5-5 5 5', 'M4 20h16']} cls="w-3.5 h-3.5" />`}
+          ${u.cta}
+        </button>
+        <span className="text-xs text-muted min-w-0">${over ? u.drop : u.hint}</span>
+      </div>
+      ${msg && html`<p className=${'text-xs leading-relaxed ' + msgCls} role="status">${msg}</p>`}
+    </div>`;
+}
+
+// Stop a stray file drop elsewhere on the page from navigating away
+['dragover', 'drop'].forEach(ev => window.addEventListener(ev, e => {
+  if (e.dataTransfer && Array.from(e.dataTransfer.types || []).includes('Files')) e.preventDefault();
+}));
+
+function Gauge({ value }) {
+  const r = 52, c = 2 * Math.PI * r;
+  const shown = value; // rendered at its final value; CSS transition animates changes between runs
+  return html`
+    <div className="relative w-36 h-36 shrink-0" role="img" aria-label=${'Score ' + value + ' of 100'}>
+      <svg viewBox="0 0 128 128" className="w-full h-full">
+        <circle cx="64" cy="64" r=${r} fill="none" stroke="var(--surface-2)" strokeWidth="11" />
+        <circle className="gauge-arc" cx="64" cy="64" r=${r} fill="none" stroke=${tone(value)} strokeWidth="11" strokeLinecap="round"
+          strokeDasharray=${c} strokeDashoffset=${c * (1 - shown / 100)} transform="rotate(-90 64 64)" />
+      </svg>
+      <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <span className="font-display text-4xl font-bold text-ink tnum leading-none">${value}</span>
+        <span className="text-xs text-muted mt-1 tnum">/ 100</span>
+      </div>
+    </div>`;
+}
+
+function Bar({ label, desc, value }) {
+  const w = value;
+  return html`
+    <div className="flex flex-col gap-1.5">
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="font-semibold text-ink text-sm">${label}</span>
+        <span className="font-display font-semibold text-ink tnum">${value}</span>
+      </div>
+      <div className="h-2.5 rounded-full bg-surface2 overflow-hidden">
+        <div className="bar-fill h-full rounded-full" style=${{ width: w + '%', background: tone(value) }}></div>
+      </div>
+      <span className="text-xs text-muted">${desc}</span>
+    </div>`;
+}
+
+function Quote({ ev }) {
+  if (!ev) return null;
+  const { text, idx, len } = ev;
+  return html`<p className="text-sm text-ink leading-relaxed">“${text.slice(0, idx)}<mark className="ev">${text.slice(idx, idx + len)}</mark>${text.slice(idx + len)}”</p>`;
+}
+
+function Section({ icon, title, sub, children, right }) {
+  return html`
+    <section className="bg-surface border border-line rounded-xl p-5 sm:p-6 flex flex-col gap-4 min-w-0">
+      <header className="flex items-start justify-between gap-3 flex-wrap">
+        <div className="flex items-start gap-2.5 min-w-0">
+          <span className="mt-0.5 text-accent"><${Icon} d=${icon} cls="w-5 h-5" /></span>
+          <div className="min-w-0">
+            <h2 className="font-display text-lg font-semibold text-navy leading-tight">${title}</h2>
+            ${sub && html`<p className="text-xs text-muted mt-0.5">${sub}</p>`}
+          </div>
+        </div>
+        ${right}
+      </header>
+      ${children}
+    </section>`;
+}
+
+function Results({ r, lang }) {
+  const t = T[lang];
+  const [copyState, setCopyState] = useState(null);
+  const [showBrief, setShowBrief] = useState(false);
+  const briefRef = useRef(null);
+  const brief = buildBrief(r, lang);
+  useEffect(() => { setCopyState(null); }, [lang, r]);
+
+  const doCopy = () => {
+    const fallback = () => {
+      setShowBrief(true);
+      setTimeout(() => {
+        const el = briefRef.current; let ok = false;
+        if (el) { el.focus(); el.select(); try { ok = document.execCommand('copy'); } catch (e) { ok = false; } }
+        if (ok) { setCopyState('ok'); setTimeout(() => setCopyState(null), 2600); } else setCopyState('fail');
+      }, 50);
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(brief).then(() => { setCopyState('ok'); setTimeout(() => setCopyState(null), 2600); }, fallback);
+      } else fallback();
+    } catch (e) { fallback(); }
+  };
+
+  const cov = r.all.slice().sort((a, b) => (b.matched - a.matched) || (b.w - a.w));
+  const tagCls = { strength: 'bg-goodsoft text-good', risk: 'bg-warnsoft text-warn', culture: 'bg-accentsoft text-accent' };
+  const tagL = lang === 'ko' ? { strength: '강점 검증', risk: '리스크 확인', culture: '컬처 핏' } : { strength: 'Strength', risk: 'Risk', culture: 'Culture fit' };
+
+  return html`
+    <div className="flex flex-col gap-5 min-w-0">
+      <!-- Summary -->
+      <section className="bg-surface border border-line rounded-xl p-5 sm:p-6 flex flex-col gap-5 min-w-0">
+        <div className="flex flex-col sm:flex-row gap-5 sm:items-center">
+          <${Gauge} value=${r.scores.overall} />
+          <div className="flex flex-col gap-2.5 min-w-0">
+            <span className="eyebrow text-xs font-semibold text-muted">${t.overall}</span>
+            <span className=${'inline-flex self-start items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-semibold ' + recStyle[r.rec]}>
+              <${Icon} d=${r.rec === 'hold' ? I.alert : I.check} />${t.rec[r.rec]}
+            </span>
+            <dl className="text-sm text-ink grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1">
+              <dt className="text-muted">${t.role}</dt><dd className="truncate" title=${r.roleTitle}>${r.roleTitle}</dd>
+              <dt className="text-muted">${t.cand}</dt><dd className="truncate" title=${r.candidate}>${r.candidate}</dd>
+            </dl>
+            <p className="text-xs text-muted tnum">${t.years(r.resYears, r.jdYears)} · ${t.reqLine(r.reqMet, r.reqTotal)}</p>
+          </div>
+        </div>
+        <div className="grid gap-5 sm:grid-cols-3 border-t border-line pt-5">
+          <${Bar} label=${t.m_core} desc=${t.m_core_d} value=${r.scores.core} />
+          <${Bar} label=${t.m_domain} desc=${t.m_domain_d} value=${r.scores.domain} />
+          <${Bar} label=${t.m_soft} desc=${t.m_soft_d} value=${r.scores.soft} />
+        </div>
+        <div className="flex flex-wrap gap-2 border-t border-line pt-4">
+          <button id="copy-brief" onClick=${doCopy} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-white font-semibold text-sm hover:opacity-90" style=${{ background: 'var(--cta2)' }}>
+            <${Icon} d=${copyState === 'ok' ? I.check : I.copy} />${copyState === 'ok' ? t.copied : t.copy}
+          </button>
+          <button id="toggle-brief" onClick=${() => setShowBrief(v => !v)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-line text-ink text-sm font-medium hover:bg-surface2">
+            <${Icon} d=${I.doc} />${showBrief ? t.hidePreview : t.preview}
+          </button>
+        </div>
+        ${copyState === 'fail' && html`<p className="text-sm text-warn">${t.copyFail}</p>`}
+        ${showBrief && html`<textarea id="brief-text" ref=${briefRef} readOnly value=${brief} rows="14" className="w-full rounded-lg border border-line bg-surface2 text-ink text-xs leading-relaxed p-3 font-mono"></textarea>`}
+      </section>
+
+      <!-- Strengths + Flags -->
+      <div className="grid gap-5 xl:grid-cols-2 min-w-0">
+        <${Section} icon=${I.check} title=${t.strengths} sub=${t.strengthsSub}>
+          <ol className="flex flex-col gap-4">
+            ${r.strengths.map((s, i) => html`
+              <li key=${i} className="flex gap-3 min-w-0">
+                <span className="w-6 h-6 shrink-0 rounded-full bg-goodsoft text-good text-xs font-bold flex items-center justify-center tnum">${i + 1}</span>
+                <div className="flex flex-col gap-1.5 min-w-0">
+                  ${s.kind === 'years'
+                    ? html`<span className="font-semibold text-ink text-sm">${t.yearsStrength(s.resYears, s.jdYears)}</span><p className="text-sm text-muted">${t.yearsEv}</p>`
+                    : html`<div className="flex items-center gap-2 flex-wrap"><span className="font-semibold text-ink text-sm">${labelOf(s.ref, lang)}</span><span className="text-[11px] px-1.5 py-0.5 rounded bg-surface2 text-muted">${t.sec[s.ref.sec]}</span></div><${Quote} ev=${s.ref.evidence} />`}
+                </div>
+              </li>`)}
+          </ol>
+        <//>
+        <${Section} icon=${I.alert} title=${t.flags} sub=${t.flagsSub}>
+          <ul className="flex flex-col gap-4">
+            ${r.flags.map((f, i) => { const ft = flagText(f, lang); return html`
+              <li key=${i} className="flex flex-col gap-1.5 min-w-0">
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span className=${'text-[11px] font-semibold px-2 py-0.5 rounded-full ' + sevStyle[f.sev]}>${t.sevL[f.sev]}</span>
+                  <span className="font-semibold text-ink text-sm">${ft.title}</span>
+                </div>
+                <p className="text-sm text-muted leading-relaxed">${ft.body}</p>
+              </li>`; })}
+          </ul>
+        <//>
+      </div>
+
+      <!-- Keyword coverage -->
+      <${Section} icon=${I.doc} title=${t.coverage} sub=${`${r.all.filter(x => x.matched).length} / ${r.all.length}`}>
+        <div className="flex flex-wrap gap-2">
+          ${cov.map(x => html`
+            <span key=${x.id} className=${'inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full border ' + (x.matched ? 'bg-goodsoft text-good border-transparent' : 'bg-surface text-bad border-line')} title=${t.sec[x.sec]}>
+              <${Icon} d=${x.matched ? I.check : ['M18 6L6 18', 'M6 6l12 12']} cls="w-3 h-3" />${labelOf(x, lang)}${x.sec === 'req' ? html`<span className="opacity-70">· ${t.sec.req}</span>` : null}
+            </span>`)}
+        </div>
+      <//>
+
+      <!-- Questions -->
+      <${Section} icon=${I.chat} title=${t.questions} sub=${t.questionsSub}>
+        <div className="grid gap-4 lg:grid-cols-2">
+          ${r.questions.map((qd, i) => { const q = questionText(qd, lang); return html`
+            <article key=${i} className=${'rounded-lg border border-line bg-bg p-4 flex flex-col gap-3 min-w-0 ' + (i === 4 && r.questions.length === 5 ? 'lg:col-span-2' : '')}>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="font-display text-sm font-bold text-accent tnum">Q${i + 1}</span>
+                <span className=${'text-[11px] font-semibold px-2 py-0.5 rounded-full ' + tagCls[q.tag]}>${tagL[q.tag]}</span>
+                <span className="text-sm font-semibold text-ink">${q.comp}</span>
+              </div>
+              <div className="flex flex-col gap-1">
+                <span className="eyebrow text-[11px] font-semibold text-muted">${t.look}</span>
+                <p className="text-sm text-muted leading-relaxed">${q.look}</p>
+              </div>
+              <div className="flex flex-col gap-1">
+                <span className="eyebrow text-[11px] font-semibold text-accent">${t.q}</span>
+                <p className="text-[15px] text-ink leading-relaxed font-medium">${q.q}</p>
+              </div>
+              <div className="flex flex-col gap-1 border-t border-line pt-3">
+                <span className="eyebrow text-[11px] font-semibold text-muted">${t.follow}</span>
+                <p className="text-sm text-ink leading-relaxed">${q.follow}</p>
+              </div>
+            </article>`; })}
+        </div>
+      <//>
+      <p className="text-xs text-muted leading-relaxed">${t.method}</p>
+    </div>`;
+}
+
+/* ==========================================================================
+   Kate Shin-Ae Song — HR & AI Talent Partner portfolio
+   The TalentMatch AI engine and result components above are reused as-is.
+   ========================================================================== */
+const SITE = {
+  ko: {
+    logoRole: 'HR & AI Talent Partner',
+    nav: { overview: '개요', lab: 'AI 채용 툴', record: '경력·성과', business: '비즈니스·CX', contact: '연락처' },
+    live: 'LIVE',
+    heroEyebrow: 'Senior HR & Talent Acquisition Partner',
+    heroTitle: '15년+ 글로벌 HR·헤드헌팅 전문성과 AI 워크플로우 자동화를 결합한 전략적 Talent 파트너',
+    heroSub: '국내 최상위 서치펌(유니코써치)의 아웃바운드 인재 발굴 역량, 외국계 금융·호스피탈리티 기업의 인하우스 HR 기획·운영 경험, 그리고 바이브 코딩(Vibe Coding)으로 직접 구축한 채용 자동화 도구를 겸비한 시니어 HR 파트너입니다.',
+    badges: ['Full-Cycle Recruiting', 'HR Policy & C&B', 'Bilingual (EN/KR · 호주 국적)', 'AI & Vibe Coding Builder'],
+    ctaTool: 'Live AI 채용 툴 체험하기', ctaContact: '연락 및 커피챗 제안',
+    facts: [
+      ['15+', '년', '글로벌 HR · 헤드헌팅 경력'],
+      ['200', '명', '조직 인사체계 개편 주도'],
+      ['6', '곳', '대표 금융권 클로징 사례'],
+      ['EN/KR', '', '이중언어 · IELTS 7.0']
+    ],
+    labEyebrow: 'Interactive AI Lab',
+    labTitle: 'TalentMatch AI',
+    labIntro: '채용 담당자가 JD 분석과 구조화 면접 질문 설계에 소요하는 시간을 단축하기 위해 바이브 코딩으로 직접 설계·구축한 실무 프로토타입입니다.',
+    labPoints: ['API 키 없이 브라우저에서 즉시 분석', '후보자 데이터 외부 전송 없음', '한국어·영어 JD/이력서 모두 지원'],
+    recordEyebrow: 'Core Track Record', recordTitle: '경력 및 핵심 성과',
+    filters: { all: '전체', search: '헤드헌팅·서치', hr: '인하우스 HR·C&B', finance: '금융권', global: '글로벌·영문' },
+    closings: '대표 클로징 사례',
+    bizEyebrow: 'Entrepreneurship & CX', bizTitle: 'Anmok Stay',
+    bizPeriod: '2022.03 – 현재 · 제주',
+    bizLead: '4년간의 호스팅은 비즈니스 오너십과 고객 경험(CX)을 고도화한 시간이었습니다. 숙소 기획부터 P&L, 글로벌 게스트 응대, 운영 자동화까지 직접 책임졌습니다.',
+    metrics: [
+      ['3 Boutique Properties', '스테이 3채 기획·운영 및 P&L 결산 총괄'],
+      ['Airbnb Superhost', '다국어 글로벌 게스트 응대 및 최상위 만족도 유지'],
+      ['Digital & AI Ops', 'SNS 마케팅 및 운영·채용 자동화 툴 개발']
+    ],
+    eduEyebrow: 'Education & Certifications', eduTitle: '학력 · 자격',
+    contactEyebrow: 'Contact', contactTitle: '연락처',
+    contactLead: '채용 포지션 제안, 커피챗, 협업 문의 모두 환영합니다.',
+    email: '이메일', phone: '전화', linkedin: 'LinkedIn',
+    copy: '복사', copied: '복사됨', copyFail: '자동 복사가 막혀 있어 주소를 선택해 두었습니다. Ctrl+C로 복사하세요.',
+    footer: '© 2026 Kate Shin-Ae Song. Built with Vibe Coding & AI.'
+  },
+  en: {
+    logoRole: 'HR & AI Talent Partner',
+    nav: { overview: 'Overview', lab: 'AI Talent Tool', record: 'Track Record', business: 'Business & CX', contact: 'Contact' },
+    live: 'LIVE',
+    heroEyebrow: 'Senior HR & Talent Acquisition Partner',
+    heroTitle: '15+ Years of Global HR & Executive Search Expertise, Powered by AI Workflow Automation.',
+    heroSub: 'A senior HR partner who brings outbound talent sourcing from a top-tier Korean executive search firm (Unico Search), in-house HR planning and operations at global financial and hospitality companies, and recruiting automation tools built hands-on through vibe coding.',
+    badges: ['Full-Cycle Recruiting', 'HR Policy & C&B', 'Bilingual (EN/KR · Australian Citizen)', 'AI & Vibe Coding Builder'],
+    ctaTool: 'Try the Live AI Recruiting Tool', ctaContact: 'Get in Touch / Coffee Chat',
+    facts: [
+      ['15+', 'yrs', 'Global HR & executive search'],
+      ['200', '', 'Employees covered by an HR system redesign'],
+      ['6', '', 'Flagship financial-sector placements'],
+      ['EN/KR', '', 'Bilingual · IELTS 7.0']
+    ],
+    labEyebrow: 'Interactive AI Lab',
+    labTitle: 'TalentMatch AI',
+    labIntro: 'A working prototype I designed and built through vibe coding to cut the time recruiters spend analyzing JDs and designing structured interview questions.',
+    labPoints: ['Instant in-browser analysis, no API key', 'Candidate data never leaves the page', 'Handles Korean and English JDs and resumes'],
+    recordEyebrow: 'Core Track Record', recordTitle: 'Experience & Impact',
+    filters: { all: 'All', search: 'Executive Search', hr: 'In-house HR & C&B', finance: 'Financial Services', global: 'Global & English' },
+    closings: 'Flagship closings',
+    bizEyebrow: 'Entrepreneurship & CX', bizTitle: 'Anmok Stay',
+    bizPeriod: '2022.03 – Present · Jeju',
+    bizLead: 'Four years of hosting built hands-on business ownership and sharpened customer experience (CX). I own everything from property concept and P&L to global guest care and operations automation.',
+    metrics: [
+      ['3 Boutique Properties', 'Planned and run three stays, with full P&L ownership'],
+      ['Airbnb Superhost', 'Multilingual care for global guests with top-tier satisfaction'],
+      ['Digital & AI Ops', 'Social media marketing plus self-built ops and hiring automation tools']
+    ],
+    eduEyebrow: 'Education & Certifications', eduTitle: 'Education & Credentials',
+    contactEyebrow: 'Contact', contactTitle: 'Let’s talk',
+    contactLead: 'Open to roles, coffee chats and collaboration.',
+    email: 'Email', phone: 'Phone', linkedin: 'LinkedIn',
+    copy: 'Copy', copied: 'Copied', copyFail: 'Clipboard is blocked here, so the address is selected. Press Ctrl+C to copy.',
+    footer: '© 2026 Kate Shin-Ae Song. Built with Vibe Coding & AI.'
+  }
+};
+
+const RECORD = [
+  {
+    id: 'unico', tags: ['search', 'finance'],
+    org: { ko: '유니코써치', en: 'Unico Search' },
+    role: { ko: '금융팀 부장', en: 'Senior Manager, Financial Services Practice' },
+    period: '2018.05 – 2022.01',
+    summary: {
+      ko: '증권·자산운용·외국계 은행·핀테크 핵심 인재 풀사이클 채용 및 다이렉트 소싱 파이프라인 구축',
+      en: 'Full-cycle search for key talent across securities, asset management, foreign banks and fintech, built on a direct-sourcing pipeline'
+    },
+    closings: [
+      { ko: ['삼성증권', 'HRD 전문가'], en: ['Samsung Securities', 'HRD Specialist'] },
+      { ko: ['KB국민은행', '조직심리 자문역 · 사내 아나운서'], en: ['KB Kookmin Bank', 'Org. Psychology Advisor · In-house Announcer'] },
+      { ko: ['신한금융투자', '리스크 관리 · 글로벌전략'], en: ['Shinhan Investment Corp.', 'Risk Management · Global Strategy'] },
+      { ko: ['NH투자증권', '신용리스크 · 화이트해커 · DMA'], en: ['NH Investment & Securities', 'Credit Risk · White-hat Hacker · DMA'] },
+      { ko: ['대신증권', '해외주식 영업 · 컨텐츠마케팅'], en: ['Daishin Securities', 'Overseas Equity Sales · Content Marketing'] },
+      { ko: ['이지스자산운용', '공간기획 · 브랜딩 컨설턴트'], en: ['IGIS Asset Management', 'Space Planning · Branding Consultant'] }
+    ]
+  },
+  {
+    id: 'jejusun', tags: ['hr', 'global'],
+    org: { ko: '제주썬호텔 & 카지노', en: 'Jeju Sun Hotel & Casino (Subsidiary of Solaire)' },
+    role: { ko: '경영기획팀 팀장', en: 'Team Lead, Corporate Planning' },
+    period: '2015.08 – 2017.07',
+    bullets: {
+      ko: ['200명 규모 조직의 인사체계(채용·평가·승진·보상) 개편 및 인력 효율화 프로젝트 주도', '전사 KPI 수립', '해외 모회사(Solaire) 영문 커뮤니케이션'],
+      en: ['Led the redesign of the HR system (hiring, appraisal, promotion, pay) and a workforce-efficiency project for a 200-person organization', 'Set company-wide KPIs', 'Owned English communication with the overseas parent company (Solaire)']
+    }
+  },
+  {
+    id: 'nomura', tags: ['hr', 'finance', 'global'],
+    org: { ko: '노무라이화자산운용', en: 'Nomura-Rifa Asset Management' },
+    role: { ko: '경영지원팀 차장', en: 'Deputy General Manager, Corporate Support' },
+    period: '2011.07 – 2014.02',
+    bullets: {
+      ko: ['글로벌 HR 가이드라인의 국내 노동법 맞춤형 로컬라이징', '영업 성과연동 인센티브(C&B) 설계', '급여·DB퇴직연금·HRIS 총괄 및 결산/금감원 보고'],
+      en: ['Localized global HR guidelines to Korean labor law', 'Designed a sales performance-linked incentive plan (C&B)', 'Ran payroll, DB pension and HRIS, plus closing and FSS regulatory reporting']
+    }
+  },
+  {
+    id: 'global', tags: ['global', 'finance'],
+    org: { ko: 'Global Foundation', en: 'Global Foundation' },
+    role: { ko: 'Crowe Horwath Sydney · AIG · Goldman Sachs', en: 'Crowe Horwath Sydney · AIG · Goldman Sachs' },
+    period: '1999 – 2011',
+    bullets: {
+      ko: ['호주 시드니 회계법인(Crowe Horwath) 팀 코디네이터: 인턴 채용·온보딩·영문계약·ATO 대응', 'AIG손해보험 부사장 보좌', '골드만삭스 기업금융부 근무'],
+      en: ['Team Coordinator at Crowe Horwath, Sydney: intern hiring, onboarding, English contracts and ATO liaison', 'Assistant to the Vice President, AIG General Insurance', 'Corporate Finance Division, Goldman Sachs']
+    }
+  }
+];
+
+const EDU = [
+  { ko: ['William Angliss TAFE', '호주 멜버른 · 호텔경영학 졸업'], en: ['William Angliss TAFE', 'Melbourne, Australia · Hospitality Management'] },
+  { ko: ['이화여자대학교', '국제사무학과 졸업'], en: ['Ewha Womans University', 'International Office Administration'] },
+  { ko: ['직업상담사 2급', '국가기술자격'], en: ['Vocational Counselor, Level 2', 'Korean national certification'] },
+  { ko: ['CPA Foundation Course', 'UTS Sydney'], en: ['CPA Foundation Course', 'UTS Sydney'] },
+  { ko: ['호주 국적', 'IELTS 7.0'], en: ['Australian Citizen', 'IELTS 7.0'] }
+];
+
+const CONTACT = { email: 'shinaes@naver.com', phone: '010-3233-3845', linkedin: 'https://www.linkedin.com/in/katesong' };
+const NAV_IDS = ['overview', 'lab', 'record', 'business', 'contact'];
+
+function scrollToId(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const startY = window.scrollY;
+  el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  // Some embedded views skip smooth scrolling; jump directly if nothing moved
+  setTimeout(() => {
+    const off = Math.abs(el.getBoundingClientRect().top) > 160;
+    if (off && window.scrollY === startY) el.scrollIntoView({ block: 'start' });
+  }, 700);
+}
+
+function Eyebrow({ children }) {
+  return html`<span className="eyebrow text-xs font-semibold text-accent">${children}</span>`;
+}
+
+/* ---------------------------------------------------------- AI Lab section */
+function ToolLab({ lang }) {
+  const t = T[lang]; const s = SITE[lang];
+  const [jd, setJd] = useState(SAMPLE[lang].jd);
+  const [resume, setResume] = useState(SAMPLE[lang].resume);
+  const [result, setResult] = useState(() => analyze(SAMPLE[lang].jd, SAMPLE[lang].resume));
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState('');
+  const resultsRef = useRef(null);
+
+  // Site language toggle also switches the tool's sample input when it is still loaded
+  useEffect(() => {
+    const other = lang === 'ko' ? 'en' : 'ko';
+    if (jd === SAMPLE[other].jd && resume === SAMPLE[other].resume) {
+      setJd(SAMPLE[lang].jd); setResume(SAMPLE[lang].resume);
+      setResult(analyze(SAMPLE[lang].jd, SAMPLE[lang].resume));
+    }
+    setErr('');
+  }, [lang]);
+
+  const run = () => {
+    if (!jd.trim() || !resume.trim()) { setErr(t.needBoth); return; }
+    setErr(''); setBusy(true);
+    setTimeout(() => {
+      setResult(analyze(jd, resume)); setBusy(false);
+      if (window.innerWidth < 1024 && resultsRef.current) resultsRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 450);
+  };
+  const loadSample = () => { setJd(SAMPLE[lang].jd); setResume(SAMPLE[lang].resume); setErr(''); };
+  const clearAll = () => { setJd(''); setResume(''); setResult(null); setErr(''); };
+
+  return html`
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div className="flex flex-col gap-2 max-w-2xl">
+          <${Eyebrow}>${s.labEyebrow}<//>
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy flex items-center gap-3 flex-wrap">${s.labTitle}
+            <span className="text-[11px] font-bold px-2 py-1 rounded-full bg-badsoft text-bad tracking-wider inline-flex items-center gap-1.5"><span className="live-dot"></span>${s.live} DEMO</span>
+          </h2>
+          <p className="text-base text-muted leading-relaxed">${s.labIntro}</p>
+        </div>
+        <ul className="flex flex-col gap-1.5 text-sm text-ink shrink-0">
+          ${s.labPoints.map(p => html`<li key=${p} className="flex items-center gap-2"><span className="text-good"><${Icon} d=${I.check} /></span>${p}</li>`)}
+        </ul>
+      </div>
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start">
+        <section className="bg-surface border border-line rounded-xl p-5 sm:p-6 flex flex-col gap-4 min-w-0 shadow-card lg:sticky lg:top-28">
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <h3 className="font-display text-lg font-semibold text-navy">${t.inputTitle}</h3>
+            <div className="flex gap-2">
+              <button id="load-sample" onClick=${loadSample} className="px-3 py-1.5 rounded-lg border border-line text-sm font-medium text-accent hover:bg-accentsoft">${t.sample}</button>
+              <button id="clear" onClick=${clearAll} className="px-3 py-1.5 rounded-lg text-sm text-muted hover:bg-surface2">${t.clear}</button>
+            </div>
+          </div>
+          <label className="flex flex-col gap-1.5" htmlFor="jd">
+            <span className="flex items-center justify-between text-sm font-semibold text-ink"><span className="inline-flex items-center gap-1.5"><${Icon} d=${I.doc} />${t.jd}</span><span className="text-xs font-normal text-muted tnum">${jd.length.toLocaleString()} ${t.chars}</span></span>
+            <textarea id="jd" value=${jd} onChange=${e => setJd(e.target.value)} rows="11" placeholder=${t.jdPh}
+              className="w-full rounded-lg border border-line bg-bg text-ink text-sm leading-relaxed p-3"></textarea>
+          </label>
+            <${FileSlot} id="jd-file" lang=${lang} onText=${v => { setJd(v); setErr(''); }} />
+          <label className="flex flex-col gap-1.5" htmlFor="resume">
+            <span className="flex items-center justify-between text-sm font-semibold text-ink"><span className="inline-flex items-center gap-1.5"><${Icon} d=${I.user} />${t.resume}</span><span className="text-xs font-normal text-muted tnum">${resume.length.toLocaleString()} ${t.chars}</span></span>
+            <textarea id="resume" value=${resume} onChange=${e => setResume(e.target.value)} rows="11" placeholder=${t.resumePh}
+              className="w-full rounded-lg border border-line bg-bg text-ink text-sm leading-relaxed p-3"></textarea>
+          </label>
+            <${FileSlot} id="resume-file" lang=${lang} onText=${v => { setResume(v); setErr(''); }} />
+          ${err && html`<p className="text-sm text-bad">${err}</p>`}
+          <button id="run" onClick=${run} disabled=${busy}
+            className="w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-lg bg-btn hover:bg-btnhover text-white font-semibold disabled:opacity-70">
+            ${busy ? html`<span className="spin inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full"></span>` : html`<${Icon} d=${I.spark} />`}
+            ${busy ? t.running : t.run}
+          </button>
+          <p className="flex items-center gap-1.5 text-xs text-muted"><${Icon} d=${I.lock} cls="w-3.5 h-3.5" />${t.privacy}</p>
+        </section>
+        <div ref=${resultsRef} className="min-w-0 scroll-mt-28">
+          ${result
+            ? html`<div style=${{ opacity: busy ? 0.5 : 1, transition: 'opacity .2s' }}><${Results} r=${result} lang=${lang} /></div>`
+            : html`<section className="bg-surface border border-dashed border-line rounded-xl p-8 flex flex-col gap-2 items-start">
+                <h3 className="font-display text-lg font-semibold text-navy">${t.emptyTitle}</h3>
+                <p className="text-sm text-muted">${t.emptyBody}</p>
+                <button onClick=${loadSample} className="mt-2 px-3 py-1.5 rounded-lg border border-line text-sm font-medium text-accent hover:bg-accentsoft">${t.sample}</button>
+              </section>`}
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ------------------------------------------------------- Track record */
+function TrackRecord({ lang }) {
+  const s = SITE[lang];
+  const [filter, setFilter] = useState('all');
+  const list = RECORD.filter(r => filter === 'all' || r.tags.includes(filter));
+  return html`
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-2">
+        <${Eyebrow}>${s.recordEyebrow}<//>
+        <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy">${s.recordTitle}</h2>
+      </div>
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter">
+        ${Object.entries(s.filters).map(([k, label]) => {
+          const n = k === 'all' ? RECORD.length : RECORD.filter(r => r.tags.includes(k)).length;
+          const on = filter === k;
+          return html`<button key=${k} id=${'filter-' + k} onClick=${() => setFilter(k)} aria-pressed=${on}
+            className=${'px-3.5 py-2 rounded-full text-sm font-medium border ' + (on ? 'text-white border-transparent' : 'bg-surface text-ink border-line hover:bg-surface2')}
+            style=${on ? { background: 'var(--cta2)' } : null}>${label} <span className="tnum opacity-70">${n}</span></button>`;
+        })}
+      </div>
+      <ol className="relative flex flex-col gap-5">
+        ${list.map(r => html`
+          <li key=${r.id} className="bg-surface border border-line rounded-xl shadow-card p-5 sm:p-6 flex flex-col gap-4 min-w-0">
+            <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+              <div className="min-w-0">
+                <h3 className="font-display text-xl font-bold text-navy">${r.org[lang]}</h3>
+                <p className="text-sm font-medium text-ink mt-0.5">${r.role[lang]}</p>
+              </div>
+              <span className="text-sm text-muted tnum shrink-0 sm:pt-1">${r.period}</span>
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              ${r.tags.map(tg => html`<span key=${tg} className="text-[11px] px-2 py-0.5 rounded bg-accentsoft text-accent font-medium">${s.filters[tg]}</span>`)}
+            </div>
+            ${r.summary && html`<p className="text-[15px] text-ink leading-relaxed">${r.summary[lang]}</p>`}
+            ${r.bullets && html`<ul className="flex flex-col gap-2">
+              ${r.bullets[lang].map((b, i) => html`<li key=${i} className="flex gap-2.5 text-[15px] text-ink leading-relaxed"><span className="mt-2 w-1.5 h-1.5 rounded-full shrink-0" style=${{ background: 'var(--accent)' }}></span><span className="min-w-0">${b}</span></li>`)}
+            </ul>`}
+            ${r.closings && html`<div className="flex flex-col gap-3">
+              <span className="eyebrow text-[11px] font-semibold text-muted">${s.closings}</span>
+              <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                ${r.closings.map((c, i) => html`
+                  <div key=${i} className="rounded-lg border border-line bg-bg p-3.5 flex flex-col gap-1 min-w-0">
+                    <span className="font-semibold text-ink text-sm">${c[lang][0]}</span>
+                    <span className="text-sm text-muted leading-snug">${c[lang][1]}</span>
+                  </div>`)}
+              </div>
+            </div>`}
+          </li>`)}
+      </ol>
+    </div>`;
+}
+
+/* ------------------------------------------------------------ copy helper */
+function CopyField({ id, value, lang }) {
+  const s = SITE[lang];
+  const [state, setState] = useState(null);
+  const ref = useRef(null);
+  const selectIt = () => { const el = ref.current; if (!el) return; const r = document.createRange(); r.selectNodeContents(el); const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r); };
+  const onCopy = () => {
+    const fallback = () => { selectIt(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} setState(ok ? 'ok' : 'fail'); if (ok) setTimeout(() => setState(null), 2200); };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(value).then(() => { setState('ok'); setTimeout(() => setState(null), 2200); }, fallback);
+      else fallback();
+    } catch (e) { fallback(); }
+  };
+  return html`
+    <div className="flex flex-col gap-1.5 min-w-0">
+      <div className="flex items-center gap-2 min-w-0">
+        <span ref=${ref} className="font-medium text-ink select-all break-all min-w-0">${value}</span>
+        <button id=${id} onClick=${onCopy} className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-line text-xs font-semibold text-accent hover:bg-accentsoft">
+          <${Icon} d=${state === 'ok' ? I.check : I.copy} cls="w-3.5 h-3.5" />${state === 'ok' ? s.copied : s.copy}
+        </button>
+      </div>
+      ${state === 'fail' && html`<span className="text-xs text-warn">${s.copyFail}</span>`}
+    </div>`;
+}
+
+/* ------------------------------------------------------------------- Site */
+function Site() {
+  const [lang, setLang] = useState('ko');
+  const [active, setActive] = useState('overview');
+  const s = SITE[lang];
+
+  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
+  useEffect(() => {
+    let obs;
+    try {
+      obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id); });
+      }, { rootMargin: '-35% 0px -60% 0px' });
+      NAV_IDS.forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
+    } catch (e) {}
+    return () => obs && obs.disconnect();
+  }, []);
+
+  const NavBtn = ({ id }) => {
+    const on = active === id; const isLab = id === 'lab';
+    return html`<button onClick=${() => scrollToId(id)} id=${'nav-' + id} aria-current=${on ? 'true' : null}
+      className=${'shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap ' +
+        (isLab ? 'text-white font-semibold ' : on ? 'text-navy bg-surface2 ' : 'text-muted hover:text-ink hover:bg-surface2 ')}
+      style=${isLab ? { background: 'var(--btn)' } : null}>
+      ${isLab && html`<${Icon} d=${I.spark} cls="w-3.5 h-3.5" />`}${s.nav[id]}
+      ${isLab && html`<span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white/20 tracking-wider">${s.live}</span>`}
+    </button>`;
+  };
+
+  const LangToggle = html`
+    <div className="inline-flex rounded-lg border border-line p-0.5 shrink-0" role="group" aria-label="Language">
+      ${[['ko', 'KR'], ['en', 'EN']].map(([k, l]) => html`
+        <button key=${k} id=${'lang-' + k} onClick=${() => setLang(k)} aria-pressed=${lang === k}
+          className=${'px-2.5 py-1 rounded-md text-xs font-bold ' + (lang === k ? 'text-white' : 'text-muted hover:text-ink')}
+          style=${lang === k ? { background: 'var(--cta2)' } : null}>${l}</button>`)}
+    </div>`;
+
+  return html`
+    <div className="min-h-screen flex flex-col">
+      <header className="site-header">
+        <div className="gutter max-w-7xl mx-auto py-3 flex flex-col gap-2 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex items-center justify-between gap-3 min-w-0">
+            <button onClick=${() => scrollToId('overview')} className="flex items-center gap-2.5 min-w-0 text-left">
+              <span className="w-9 h-9 shrink-0 rounded-lg flex items-center justify-center text-white font-display font-bold text-sm" style=${{ background: '#1B365D' }}>KS</span>
+              <span className="min-w-0 leading-tight">
+                <span className="block font-display font-bold text-navy text-[15px] truncate">Kate Shin-Ae Song<span className="hidden sm:inline text-muted font-medium"> | ${s.logoRole}</span></span>
+                <span className="block sm:hidden text-xs text-muted">${s.logoRole}</span>
+              </span>
+            </button>
+            <div className="lg:hidden">${LangToggle}</div>
+          </div>
+          <nav className="flex items-center gap-1 overflow-x-auto nav-scroll -mx-1 px-1" aria-label="Sections">
+            ${NAV_IDS.map(id => html`<${NavBtn} key=${id} id=${id} />`)}
+            <div className="hidden lg:block ml-2">${LangToggle}</div>
+          </nav>
+        </div>
+      </header>
+
+      <main className="flex-1">
+        <!-- Hero / Overview -->
+        <section id="overview" className="hero">
+          <div className="gutter max-w-7xl mx-auto py-14 sm:py-20 grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-center">
+            <div className="flex flex-col gap-6 min-w-0">
+              <span className="eyebrow text-xs font-semibold" style=${{ color: '#9EC2EC' }}>${s.heroEyebrow}</span>
+              <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight text-white">${s.heroTitle}</h1>
+              <p className="text-base sm:text-lg leading-relaxed max-w-3xl" style=${{ color: '#C9D6E8' }}>${s.heroSub}</p>
+              <ul className="flex flex-wrap gap-2">
+                ${s.badges.map(b => html`<li key=${b} className="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-full" style=${{ background: 'rgba(255,255,255,.10)', color: '#E6EEF8', border: '1px solid rgba(255,255,255,.18)' }}>${b}</li>`)}
+              </ul>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <button id="cta-tool" onClick=${() => scrollToId('lab')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-white shadow-card" style=${{ background: '#2B6CB0' }}>
+                  <${Icon} d=${I.spark} />${s.ctaTool}
+                </button>
+                <button id="cta-contact" onClick=${() => scrollToId('contact')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold" style=${{ background: '#FFFFFF', color: '#1B365D' }}>
+                  <${Icon} d=${I.chat} />${s.ctaContact}
+                </button>
+              </div>
+            </div>
+            <dl className="grid grid-cols-2 gap-3">
+              ${s.facts.map(([n, u, l]) => html`
+                <div key=${l} className="rounded-xl p-4 flex flex-col gap-1" style=${{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.14)' }}>
+                  <dt className="font-display text-2xl sm:text-3xl font-bold text-white tnum">${n}<span className="text-base font-medium" style=${{ color: '#9EC2EC' }}>${u ? ' ' + u : ''}</span></dt>
+                  <dd className="text-xs sm:text-sm leading-snug" style=${{ color: '#C9D6E8' }}>${l}</dd>
+                </div>`)}
+            </dl>
+          </div>
+        </section>
+
+        <!-- AI Lab -->
+        <section id="lab" className="band">
+          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16"><${ToolLab} lang=${lang} /></div>
+        </section>
+
+        <!-- Track record -->
+        <section id="record" className="band band-alt">
+          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16"><${TrackRecord} lang=${lang} /></div>
+        </section>
+
+        <!-- Business & CX -->
+        <section id="business" className="band">
+          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 flex flex-col gap-6">
+            <div className="flex flex-col gap-2 max-w-3xl">
+              <${Eyebrow}>${s.bizEyebrow}<//>
+              <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy">${s.bizTitle}</h2>
+              <span className="text-sm text-muted tnum">${s.bizPeriod}</span>
+              <p className="text-base text-ink leading-relaxed mt-1">${s.bizLead}</p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-3">
+              ${s.metrics.map(([h, d], i) => html`
+                <div key=${h} className="bg-surface border border-line rounded-xl shadow-card p-5 flex flex-col gap-3">
+                  <span className="w-10 h-10 rounded-lg bg-accentsoft text-accent flex items-center justify-center">
+                    <${Icon} d=${[['M3 21h18', 'M5 21V8l7-5 7 5v13', 'M9 21v-6h6v6'], ['M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.4l7-.9z'], I.spark][i]} cls="w-5 h-5" />
+                  </span>
+                  <h3 className="font-display text-lg font-bold text-navy">${h}</h3>
+                  <p className="text-sm text-muted leading-relaxed">${d}</p>
+                </div>`)}
+            </div>
+          </div>
+        </section>
+
+        <!-- Education + Contact -->
+        <section id="contact" className="band band-alt">
+          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 grid gap-8 lg:grid-cols-2 items-start">
+            <div className="flex flex-col gap-5 min-w-0">
+              <div className="flex flex-col gap-2">
+                <${Eyebrow}>${s.eduEyebrow}<//>
+                <h2 className="font-display text-3xl font-bold text-navy">${s.eduTitle}</h2>
+              </div>
+              <ul className="bg-surface border border-line rounded-xl shadow-card divide-y divide-[color:var(--line)]">
+                ${EDU.map((e, i) => html`
+                  <li key=${i} className="px-5 py-3.5 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-4">
+                    <span className="font-semibold text-ink">${e[lang][0]}</span>
+                    <span className="text-sm text-muted sm:text-right">${e[lang][1]}</span>
+                  </li>`)}
+              </ul>
+            </div>
+            <div className="flex flex-col gap-5 min-w-0">
+              <div className="flex flex-col gap-2">
+                <${Eyebrow}>${s.contactEyebrow}<//>
+                <h2 className="font-display text-3xl font-bold text-navy">${s.contactTitle}</h2>
+              </div>
+              <div className="bg-surface border border-line rounded-xl shadow-card p-5 sm:p-6 flex flex-col gap-5">
+                <p className="text-base text-ink">${s.contactLead}</p>
+                <dl className="flex flex-col gap-4">
+                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.email}</dt><dd><${CopyField} id="copy-email" value=${CONTACT.email} lang=${lang} /></dd></div>
+                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.phone}</dt><dd><${CopyField} id="copy-phone" value=${CONTACT.phone} lang=${lang} /></dd></div>
+                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.linkedin}</dt>
+                    <dd><a href=${CONTACT.linkedin} target="_blank" rel="noopener noreferrer" className="font-medium text-accent hover:underline break-all inline-flex items-center gap-1">linkedin.com/in/katesong <${Icon} d=${['M7 17L17 7', 'M8 7h9v9']} cls="w-3.5 h-3.5" /></a></dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer style=${{ background: 'var(--header)' }}>
+        <div className="gutter max-w-7xl mx-auto py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+          <p className="text-sm" style=${{ color: '#E6EEF8' }}>${s.footer}</p>
+          <p className="text-xs" style=${{ color: '#9FB3CF' }}>Kate Shin-Ae Song | ${s.logoRole}</p>
+        </div>
+      </footer>
+    </div>`;
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${Site} />`);
+</script>
+</html>
