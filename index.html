@@ -89,6 +89,19 @@
   .live-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pulse 1.6s ease-in-out infinite; }
   @keyframes pulse { 50% { opacity: .3; } }
   @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } html { scroll-behavior: auto; } }
+  .tab-btn { color: var(--muted); border-radius: 8px; }
+  .tab-btn:hover { color: var(--ink); background: var(--surface-2); }
+  .tab-btn.is-on { color: var(--navy); font-weight: 700; background: var(--surface-2); box-shadow: inset 0 -2px 0 var(--accent); }
+  .ai-tab { position: relative; overflow: hidden; color: #fff; background: linear-gradient(120deg, #1B365D 0%, #2B6CB0 60%, #3D8AD6 100%); box-shadow: 0 0 0 1px rgba(43,108,176,.35), 0 4px 14px rgba(43,108,176,.28); transition: transform .15s ease, box-shadow .15s ease; }
+  .ai-tab:hover { transform: translateY(-1px); box-shadow: 0 0 0 1px rgba(43,108,176,.5), 0 6px 18px rgba(43,108,176,.38); }
+  .ai-tab::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.30) 50%, transparent 70%); transform: translateX(-120%); animation: shimmer 3.6s ease-in-out infinite; }
+  .ai-tab.is-on { box-shadow: inset 0 0 0 2px rgba(255,255,255,.7), 0 4px 14px rgba(43,108,176,.35); }
+  .ai-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 800; letter-spacing: .08em; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.18); color: #fff; }
+  .ai-badge .live-dot { background: #7CF0B5; animation: glow 1.8s ease-out infinite; }
+  @keyframes shimmer { 0% { transform: translateX(-120%); } 55%, 100% { transform: translateX(120%); } }
+  @keyframes glow { 0% { box-shadow: 0 0 0 0 rgba(124,240,181,.75); } 70% { box-shadow: 0 0 0 6px rgba(124,240,181,0); } 100% { box-shadow: 0 0 0 0 rgba(124,240,181,0); } }
+  .next-cta { background: linear-gradient(120deg, #1B365D, #142B4B); }
+  @media (prefers-reduced-motion: reduce) { .ai-tab::after, .ai-badge .live-dot { animation: none; } .ai-tab::after { display: none; } }
 </style>
 
 <div id="root"></div>
@@ -1460,32 +1473,70 @@ function CopyField({ id, value, lang }) {
 }
 
 /* ------------------------------------------------------------------- Site */
+/* --------------------------------------------- tabbed layout (v2)
+   Experience (default) · AI Recruiting Tool · Business & CX · Contact  */
+const TABS = ['experience', 'ai-tool', 'business', 'contact'];
+Object.assign(SITE.ko, {
+  tabs: { experience: '경력 · 성과', 'ai-tool': 'AI 채용 툴', business: '비즈니스 · CX', contact: '연락처' },
+  facts: [
+    ['15+', '년', '글로벌 HR · 헤드헌팅 경력'],
+    ['금융', '', '유니코써치 금융팀 · 노무라이화자산운용 · 골드만삭스 · AIG'],
+    ['호스피탈리티', '', '제주썬호텔 & 카지노 · Anmok Stay'],
+    ['글로벌', '', '호주 시드니·멜버른 실무 · IELTS 7.0']
+  ],
+  compEyebrow: 'Core Competencies', compTitle: '핵심 역량',
+  comps: [
+    ['Full-Cycle Recruiting', '증권·자산운용·은행·핀테크 핵심 인재를 다이렉트 소싱부터 클로징까지 전 과정으로 채용'],
+    ['HR Policy & C&B', '200명 조직의 채용·평가·승진·보상 체계 개편, 성과연동 인센티브 설계, 급여·퇴직연금·HRIS 운영'],
+    ['Global Communication', '호주 시드니·멜버른 실무와 해외 모회사(Solaire) 커뮤니케이션 경험, 한·영 이중언어'],
+    ['AI & Vibe Coding', '채용 실무의 반복 업무를 줄이는 자동화 도구를 직접 설계·구축 (TalentMatch AI)']
+  ],
+  ctaNext: '✨ 직접 구축한 AI 채용 툴 체험해보기 →',
+  ctaNextSub: 'JD와 이력서를 넣으면 매칭 점수, 강점·리스크, STAR 면접 질문을 바로 만들어 줍니다.',
+  ctaTool: 'AI 채용 툴 체험하기', ctaContact: '연락 및 커피챗 제안',
+  aiBadge: 'LIVE'
+});
+Object.assign(SITE.en, {
+  tabs: { experience: 'Experience & Impact', 'ai-tool': 'AI Recruiting Tool', business: 'Business & CX', contact: 'Contact' },
+  facts: [
+    ['15+', 'yrs', 'Global HR & executive search'],
+    ['Finance', '', 'Unico Search FS practice · Nomura-Rifa AM · Goldman Sachs · AIG'],
+    ['Hospitality', '', 'Jeju Sun Hotel & Casino · Anmok Stay'],
+    ['Global', '', 'Hands-on work in Sydney and Melbourne · IELTS 7.0']
+  ],
+  compEyebrow: 'Core Competencies', compTitle: 'What I bring',
+  comps: [
+    ['Full-Cycle Recruiting', 'End-to-end hiring of key talent in securities, asset management, banking and fintech, from direct sourcing to closing'],
+    ['HR Policy & C&B', 'Redesigned hiring, appraisal, promotion and pay for a 200-person organization; built performance-linked incentives; ran payroll, pension and HRIS'],
+    ['Global Communication', 'Work experience in Sydney and Melbourne and with an overseas parent company (Solaire); fully bilingual in Korean and English'],
+    ['AI & Vibe Coding', 'Designs and builds automation tools that remove repetitive recruiting work (TalentMatch AI)']
+  ],
+  ctaNext: '✨ Try the AI recruiting tool I built →',
+  ctaNextSub: 'Paste or upload a JD and a resume to get a match score, strengths, risks and STAR interview questions.',
+  ctaTool: 'Try the AI Recruiting Tool', ctaContact: 'Get in Touch / Coffee Chat',
+  aiBadge: 'LIVE'
+});
+
+function readTab() {
+  try { const h = (location.hash || '').replace('#', ''); return TABS.includes(h) ? h : 'experience'; } catch (e) { return 'experience'; }
+}
+
 function Site() {
   const [lang, setLang] = useState('ko');
-  const [active, setActive] = useState('overview');
+  const [tab, setTab] = useState(readTab);
   const s = SITE[lang];
 
   useEffect(() => { document.documentElement.lang = lang; }, [lang]);
   useEffect(() => {
-    let obs;
-    try {
-      obs = new IntersectionObserver(entries => {
-        entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id); });
-      }, { rootMargin: '-35% 0px -60% 0px' });
-      NAV_IDS.forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
-    } catch (e) {}
-    return () => obs && obs.disconnect();
+    const onHash = () => setTab(readTab());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  const NavBtn = ({ id }) => {
-    const on = active === id; const isLab = id === 'lab';
-    return html`<button onClick=${() => scrollToId(id)} id=${'nav-' + id} aria-current=${on ? 'true' : null}
-      className=${'shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap ' +
-        (isLab ? 'text-white font-semibold ' : on ? 'text-navy bg-surface2 ' : 'text-muted hover:text-ink hover:bg-surface2 ')}
-      style=${isLab ? { background: 'var(--btn)' } : null}>
-      ${isLab && html`<${Icon} d=${I.spark} cls="w-3.5 h-3.5" />`}${s.nav[id]}
-      ${isLab && html`<span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white/20 tracking-wider">${s.live}</span>`}
-    </button>`;
+  const go = (id) => {
+    setTab(id);
+    try { if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id); } catch (e) {}
+    window.scrollTo({ top: 0 });
   };
 
   const LangToggle = html`
@@ -1496,12 +1547,26 @@ function Site() {
           style=${lang === k ? { background: 'var(--cta2)' } : null}>${l}</button>`)}
     </div>`;
 
+  const tabBtn = (id) => {
+    const on = tab === id;
+    if (id === 'ai-tool') return html`
+      <button key=${id} id=${'tab-' + id} role="tab" aria-selected=${on} onClick=${() => go(id)}
+        className=${'ai-tab shrink-0 min-w-0 inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap ' + (on ? 'is-on' : '')}>
+        <${Icon} d=${I.spark} cls="w-4 h-4 relative" />
+        <span className="relative truncate sm:hidden">${lang === 'en' ? 'AI Tool' : s.tabs[id]}</span><span className="relative truncate hidden sm:inline">${s.tabs[id]}</span>
+        <span className="ai-badge relative shrink-0"><span className="live-dot"></span>${s.aiBadge}</span>
+      </button>`;
+    return html`
+      <button key=${id} id=${'tab-' + id} role="tab" aria-selected=${on} onClick=${() => go(id)}
+        className=${'tab-btn shrink-0 min-w-0 truncate text-center px-3 py-2 text-sm font-medium whitespace-nowrap ' + (on ? 'is-on' : '')}>${s.tabs[id]}</button>`;
+  };
+
   return html`
     <div className="min-h-screen flex flex-col">
       <header className="site-header">
         <div className="gutter max-w-7xl mx-auto py-3 flex flex-col gap-2 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-center justify-between gap-3 min-w-0">
-            <button onClick=${() => scrollToId('overview')} className="flex items-center gap-2.5 min-w-0 text-left">
+            <button onClick=${() => go('experience')} className="flex items-center gap-2.5 min-w-0 text-left">
               <span className="w-9 h-9 shrink-0 rounded-lg flex items-center justify-center text-white font-display font-bold text-sm" style=${{ background: '#1B365D' }}>KS</span>
               <span className="min-w-0 leading-tight">
                 <span className="block font-display font-bold text-navy text-[15px] truncate">Kate Shin-Ae Song<span className="hidden sm:inline text-muted font-medium"> | ${s.logoRole}</span></span>
@@ -1510,108 +1575,142 @@ function Site() {
             </button>
             <div className="lg:hidden">${LangToggle}</div>
           </div>
-          <nav className="flex items-center gap-1 overflow-x-auto nav-scroll -mx-1 px-1" aria-label="Sections">
-            ${NAV_IDS.map(id => html`<${NavBtn} key=${id} id=${id} />`)}
+          <nav className="grid grid-cols-2 gap-1.5 sm:flex sm:items-center sm:overflow-x-auto nav-scroll py-0.5" role="tablist" aria-label="Sections">
+            ${TABS.map(tabBtn)}
             <div className="hidden lg:block ml-2">${LangToggle}</div>
           </nav>
         </div>
       </header>
 
       <main className="flex-1">
-        <!-- Hero / Overview -->
-        <section id="overview" className="hero">
-          <div className="gutter max-w-7xl mx-auto py-14 sm:py-20 grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-center">
-            <div className="flex flex-col gap-6 min-w-0">
-              <span className="eyebrow text-xs font-semibold" style=${{ color: '#9EC2EC' }}>${s.heroEyebrow}</span>
-              <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight text-white">${s.heroTitle}</h1>
-              <p className="text-base sm:text-lg leading-relaxed max-w-3xl" style=${{ color: '#C9D6E8' }}>${s.heroSub}</p>
-              <ul className="flex flex-wrap gap-2">
-                ${s.badges.map(b => html`<li key=${b} className="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-full" style=${{ background: 'rgba(255,255,255,.10)', color: '#E6EEF8', border: '1px solid rgba(255,255,255,.18)' }}>${b}</li>`)}
-              </ul>
-              <div className="flex flex-wrap gap-3 pt-1">
-                <button id="cta-tool" onClick=${() => scrollToId('lab')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-white shadow-card" style=${{ background: '#2B6CB0' }}>
-                  <${Icon} d=${I.spark} />${s.ctaTool}
-                </button>
-                <button id="cta-contact" onClick=${() => scrollToId('contact')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold" style=${{ background: '#FFFFFF', color: '#1B365D' }}>
-                  <${Icon} d=${I.chat} />${s.ctaContact}
-                </button>
+        <!-- Tab 1: Experience & Impact (default) -->
+        <div id="experience" role="tabpanel" hidden=${tab !== 'experience'}>
+          <section className="hero">
+            <div className="gutter max-w-7xl mx-auto py-12 sm:py-16 grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-center">
+              <div className="flex flex-col gap-6 min-w-0">
+                <span className="eyebrow text-xs font-semibold" style=${{ color: '#9EC2EC' }}>${s.heroEyebrow}</span>
+                <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight text-white">${s.heroTitle}</h1>
+                <p className="text-base sm:text-lg leading-relaxed max-w-3xl" style=${{ color: '#C9D6E8' }}>${s.heroSub}</p>
+                <ul className="flex flex-wrap gap-2">
+                  ${s.badges.map(b => html`<li key=${b} className="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-full" style=${{ background: 'rgba(255,255,255,.10)', color: '#E6EEF8', border: '1px solid rgba(255,255,255,.18)' }}>${b}</li>`)}
+                </ul>
+                <div className="flex flex-wrap gap-3 pt-1">
+                  <button id="cta-tool" onClick=${() => go('ai-tool')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-white shadow-card" style=${{ background: '#2B6CB0' }}>
+                    <${Icon} d=${I.spark} />${s.ctaTool}
+                  </button>
+                  <button id="cta-contact" onClick=${() => go('contact')} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold" style=${{ background: '#FFFFFF', color: '#1B365D' }}>
+                    <${Icon} d=${I.chat} />${s.ctaContact}
+                  </button>
+                </div>
               </div>
+              <dl className="grid grid-cols-2 gap-3">
+                ${s.facts.map(([n, u, l]) => html`
+                  <div key=${n} className="rounded-xl p-4 flex flex-col gap-1.5 min-w-0" style=${{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.14)' }}>
+                    <dt className="font-display text-xl sm:text-2xl font-bold text-white tnum">${n}<span className="text-sm font-medium" style=${{ color: '#9EC2EC' }}>${u ? ' ' + u : ''}</span></dt>
+                    <dd className="text-xs sm:text-sm leading-snug" style=${{ color: '#C9D6E8' }}>${l}</dd>
+                  </div>`)}
+              </dl>
             </div>
-            <dl className="grid grid-cols-2 gap-3">
-              ${s.facts.map(([n, u, l]) => html`
-                <div key=${l} className="rounded-xl p-4 flex flex-col gap-1" style=${{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.14)' }}>
-                  <dt className="font-display text-2xl sm:text-3xl font-bold text-white tnum">${n}<span className="text-base font-medium" style=${{ color: '#9EC2EC' }}>${u ? ' ' + u : ''}</span></dt>
-                  <dd className="text-xs sm:text-sm leading-snug" style=${{ color: '#C9D6E8' }}>${l}</dd>
-                </div>`)}
-            </dl>
-          </div>
-        </section>
+          </section>
 
-        <!-- AI Lab -->
-        <section id="lab" className="band">
-          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16"><${ToolLab} lang=${lang} /></div>
-        </section>
-
-        <!-- Track record -->
-        <section id="record" className="band band-alt">
-          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16"><${TrackRecord} lang=${lang} /></div>
-        </section>
-
-        <!-- Business & CX -->
-        <section id="business" className="band">
-          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 flex flex-col gap-6">
-            <div className="flex flex-col gap-2 max-w-3xl">
-              <${Eyebrow}>${s.bizEyebrow}<//>
-              <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy">${s.bizTitle}</h2>
-              <span className="text-sm text-muted tnum">${s.bizPeriod}</span>
-              <p className="text-base text-ink leading-relaxed mt-1">${s.bizLead}</p>
-            </div>
-            <div className="grid gap-4 md:grid-cols-3">
-              ${s.metrics.map(([h, d], i) => html`
-                <div key=${h} className="bg-surface border border-line rounded-xl shadow-card p-5 flex flex-col gap-3">
-                  <span className="w-10 h-10 rounded-lg bg-accentsoft text-accent flex items-center justify-center">
-                    <${Icon} d=${[['M3 21h18', 'M5 21V8l7-5 7 5v13', 'M9 21v-6h6v6'], ['M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.4l7-.9z'], I.spark][i]} cls="w-5 h-5" />
-                  </span>
-                  <h3 className="font-display text-lg font-bold text-navy">${h}</h3>
-                  <p className="text-sm text-muted leading-relaxed">${d}</p>
-                </div>`)}
-            </div>
-          </div>
-        </section>
-
-        <!-- Education + Contact -->
-        <section id="contact" className="band band-alt">
-          <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 grid gap-8 lg:grid-cols-2 items-start">
-            <div className="flex flex-col gap-5 min-w-0">
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto pt-14 sm:pt-16 flex flex-col gap-6">
               <div className="flex flex-col gap-2">
-                <${Eyebrow}>${s.eduEyebrow}<//>
-                <h2 className="font-display text-3xl font-bold text-navy">${s.eduTitle}</h2>
+                <${Eyebrow}>${s.compEyebrow}<//>
+                <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy">${s.compTitle}</h2>
               </div>
-              <ul className="bg-surface border border-line rounded-xl shadow-card divide-y divide-[color:var(--line)]">
-                ${EDU.map((e, i) => html`
-                  <li key=${i} className="px-5 py-3.5 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-4">
-                    <span className="font-semibold text-ink">${e[lang][0]}</span>
-                    <span className="text-sm text-muted sm:text-right">${e[lang][1]}</span>
-                  </li>`)}
-              </ul>
-            </div>
-            <div className="flex flex-col gap-5 min-w-0">
-              <div className="flex flex-col gap-2">
-                <${Eyebrow}>${s.contactEyebrow}<//>
-                <h2 className="font-display text-3xl font-bold text-navy">${s.contactTitle}</h2>
-              </div>
-              <div className="bg-surface border border-line rounded-xl shadow-card p-5 sm:p-6 flex flex-col gap-5">
-                <p className="text-base text-ink">${s.contactLead}</p>
-                <dl className="flex flex-col gap-4">
-                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.email}</dt><dd><${CopyField} id="copy-email" value=${CONTACT.email} lang=${lang} /></dd></div>
-                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.phone}</dt><dd><${CopyField} id="copy-phone" value=${CONTACT.phone} lang=${lang} /></dd></div>
-                  <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.linkedin}</dt>
-                    <dd><a href=${CONTACT.linkedin} target="_blank" rel="noopener noreferrer" className="font-medium text-accent hover:underline break-all inline-flex items-center gap-1">linkedin.com/in/katesong <${Icon} d=${['M7 17L17 7', 'M8 7h9v9']} cls="w-3.5 h-3.5" /></a></dd></div>
-                </dl>
+              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                ${s.comps.map(([h, d]) => html`
+                  <div key=${h} className="bg-surface border border-line rounded-xl shadow-card p-5 flex flex-col gap-2 min-w-0">
+                    <h3 className="font-display text-base font-bold text-navy">${h}</h3>
+                    <p className="text-sm text-muted leading-relaxed">${d}</p>
+                  </div>`)}
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto py-14 sm:py-16"><${TrackRecord} lang=${lang} /></div>
+          </section>
+
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto pb-16">
+              <div className="next-cta rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+                <p className="text-base leading-relaxed max-w-2xl" style=${{ color: '#DCE6F3' }}>${s.ctaNextSub}</p>
+                <button id="cta-next" onClick=${() => go('ai-tool')} className="ai-tab is-cta shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-base font-semibold">
+                  <span className="relative">${s.ctaNext}</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Tab 2: AI Recruiting Tool (kept mounted so inputs survive tab switches) -->
+        <div id="ai-tool" role="tabpanel" hidden=${tab !== 'ai-tool'}>
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto py-10 sm:py-14"><${ToolLab} lang=${lang} /></div>
+          </section>
+        </div>
+
+        <!-- Tab 3: Business & CX -->
+        <div id="business" role="tabpanel" hidden=${tab !== 'business'}>
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 flex flex-col gap-6">
+              <div className="flex flex-col gap-2 max-w-3xl">
+                <${Eyebrow}>${s.bizEyebrow}<//>
+                <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy">${s.bizTitle}</h2>
+                <span className="text-sm text-muted tnum">${s.bizPeriod}</span>
+                <p className="text-base text-ink leading-relaxed mt-1">${s.bizLead}</p>
+              </div>
+              <div className="grid gap-4 md:grid-cols-3">
+                ${s.metrics.map(([h, d], i) => html`
+                  <div key=${h} className="bg-surface border border-line rounded-xl shadow-card p-5 flex flex-col gap-3">
+                    <span className="w-10 h-10 rounded-lg bg-accentsoft text-accent flex items-center justify-center">
+                      <${Icon} d=${[['M3 21h18', 'M5 21V8l7-5 7 5v13', 'M9 21v-6h6v6'], ['M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.4l7-.9z'], I.spark][i]} cls="w-5 h-5" />
+                    </span>
+                    <h3 className="font-display text-lg font-bold text-navy">${h}</h3>
+                    <p className="text-sm text-muted leading-relaxed">${d}</p>
+                  </div>`)}
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Tab 4: Education & Contact -->
+        <div id="contact" role="tabpanel" hidden=${tab !== 'contact'}>
+          <section className="band">
+            <div className="gutter max-w-7xl mx-auto py-14 sm:py-16 grid gap-8 lg:grid-cols-2 items-start">
+              <div className="flex flex-col gap-5 min-w-0">
+                <div className="flex flex-col gap-2">
+                  <${Eyebrow}>${s.eduEyebrow}<//>
+                  <h2 className="font-display text-3xl font-bold text-navy">${s.eduTitle}</h2>
+                </div>
+                <ul className="bg-surface border border-line rounded-xl shadow-card divide-y divide-[color:var(--line)]">
+                  ${EDU.map((e, i) => html`
+                    <li key=${i} className="px-5 py-3.5 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-4">
+                      <span className="font-semibold text-ink">${e[lang][0]}</span>
+                      <span className="text-sm text-muted sm:text-right">${e[lang][1]}</span>
+                    </li>`)}
+                </ul>
+              </div>
+              <div className="flex flex-col gap-5 min-w-0">
+                <div className="flex flex-col gap-2">
+                  <${Eyebrow}>${s.contactEyebrow}<//>
+                  <h2 className="font-display text-3xl font-bold text-navy">${s.contactTitle}</h2>
+                </div>
+                <div className="bg-surface border border-line rounded-xl shadow-card p-5 sm:p-6 flex flex-col gap-5">
+                  <p className="text-base text-ink">${s.contactLead}</p>
+                  <dl className="flex flex-col gap-4">
+                    <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.email}</dt><dd><${CopyField} id="copy-email" value=${CONTACT.email} lang=${lang} /></dd></div>
+                    <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.phone}</dt><dd><${CopyField} id="copy-phone" value=${CONTACT.phone} lang=${lang} /></dd></div>
+                    <div className="flex flex-col gap-1"><dt className="eyebrow text-[11px] font-semibold text-muted">${s.linkedin}</dt>
+                      <dd><a href=${CONTACT.linkedin} target="_blank" rel="noopener noreferrer" className="font-medium text-accent hover:underline break-all inline-flex items-center gap-1">linkedin.com/in/katesong <${Icon} d=${['M7 17L17 7', 'M8 7h9v9']} cls="w-3.5 h-3.5" /></a></dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
       </main>
 
       <footer style=${{ background: 'var(--header)' }}>
