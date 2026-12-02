@@ -102,6 +102,12 @@
   @keyframes glow { 0% { box-shadow: 0 0 0 0 rgba(124,240,181,.75); } 70% { box-shadow: 0 0 0 6px rgba(124,240,181,0); } 100% { box-shadow: 0 0 0 0 rgba(124,240,181,0); } }
   .next-cta { background: linear-gradient(120deg, #1B365D, #142B4B); }
   @media (prefers-reduced-motion: reduce) { .ai-tab::after, .ai-badge .live-dot { animation: none; } .ai-tab::after { display: none; } }
+  .avatar { width: 76px; height: 76px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #3D8AD6, #1B365D); box-shadow: 0 0 0 3px rgba(255,255,255,.85), 0 8px 24px rgba(0,0,0,.25); }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .avatar span { font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 28px; color: #fff; letter-spacing: .02em; }
+  @media (min-width: 640px) { .avatar { width: 112px; height: 112px; } .avatar span { font-size: 40px; } }
+  .mini-id { border-bottom: 1px solid rgba(255,255,255,.16); position: relative; }
+  .mini-id::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 48px; height: 2px; background: #6FA6E4; border-radius: 2px; }
 </style>
 
 <div id="root"></div>
@@ -1254,8 +1260,8 @@ const RECORD = [
     role: { ko: '경영기획팀 팀장', en: 'Team Lead, Corporate Planning' },
     period: '2015.08 – 2017.07',
     bullets: {
-      ko: ['200명 규모 조직의 인사체계(채용·평가·승진·보상) 개편 및 인력 효율화 프로젝트 주도', '전사 KPI 수립', '해외 모회사(Solaire) 영문 커뮤니케이션'],
-      en: ['Led the redesign of the HR system (hiring, appraisal, promotion, pay) and a workforce-efficiency project for a 200-person organization', 'Set company-wide KPIs', 'Owned English communication with the overseas parent company (Solaire)']
+      ko: ['200명 규모 조직의 인사체계(채용·평가·승진·보상) 개편 및 인력 효율화 프로젝트 주도', '호텔·카지노 CI/BI 리브랜딩 프로젝트 관리 (Rebranding Project Management)', '해외 모회사(Solaire) 영문 커뮤니케이션'],
+      en: ['Led the redesign of the HR system (hiring, appraisal, promotion, pay) and a workforce-efficiency project for a 200-person organization', 'Managed the hotel and casino rebranding project (CI/BI)', 'Owned English communication with the overseas parent company (Solaire)']
     }
   },
   {
@@ -1274,8 +1280,8 @@ const RECORD = [
     role: { ko: 'Crowe Horwath Sydney · AIG · Goldman Sachs', en: 'Crowe Horwath Sydney · AIG · Goldman Sachs' },
     period: '1999 – 2011',
     bullets: {
-      ko: ['호주 시드니 회계법인(Crowe Horwath) 팀 코디네이터: 인턴 채용·온보딩·영문계약·ATO 대응', 'AIG손해보험 부사장 보좌', '골드만삭스 기업금융부 근무'],
-      en: ['Team Coordinator at Crowe Horwath, Sydney: intern hiring, onboarding, English contracts and ATO liaison', 'Assistant to the Vice President, AIG General Insurance', 'Corporate Finance Division, Goldman Sachs']
+      ko: ['호주 시드니 회계법인(Crowe Horwath) 팀 코디네이터: 인턴 채용·온보딩·영문계약·ATO 대응', 'AIG손해보험 부사장 보좌', '골드만삭스(Goldman Sachs) 투자은행부문(IBD) 팀 어시스턴트: 기업금융 딜 팀의 업무 운영 지원'],
+      en: ['Team Coordinator at Crowe Horwath, Sydney: intern hiring, onboarding, English contracts and ATO liaison', 'Assistant to the Vice President, AIG General Insurance', 'Team Assistant, Investment Banking Division, Goldman Sachs: supported deal-team operations in corporate finance']
     }
   }
 ];
@@ -1517,6 +1523,20 @@ Object.assign(SITE.en, {
   aiBadge: 'LIVE'
 });
 
+Object.assign(SITE.ko, { positioning: 'Senior HR & Talent Acquisition Partner' });
+Object.assign(SITE.en, { positioning: 'Senior HR & Talent Acquisition Partner' });
+
+/* Circular profile photo: drop a profile.jpg next to index.html to show it; initials otherwise */
+function Avatar() {
+  const [ok, setOk] = useState(true);
+  return html`<div className="avatar shrink-0" aria-label="Kate Shin-Ae Song">
+    ${ok ? html`<img src="profile.jpg" alt="Kate Shin-Ae Song" onError=${() => setOk(false)} />` : html`<span>KS</span>`}
+  </div>`;
+}
+
+Object.assign(SITE.ko, { bizLead: 'William Angliss TAFE 호스피탈리티 전공과 제주썬호텔 경험을 바탕으로, 공간과 고객 경험(CX)의 가치를 비즈니스 오너십으로 확장한 4년이었습니다. 스테이 3채의 기획·손익(P&L) 관리부터 글로벌 게스트 응대, AI 기반 운영 자동화까지 직접 설계하고 실행했습니다.' });
+Object.assign(SITE.en, { bizLead: 'Building on my William Angliss hospitality background and Jeju Sun experience, these four years expanded my focus on space and customer experience (CX) into hands-on business ownership—spanning P&L management across three stays, global guest care, and AI-enabled operational automation.' });
+
 function readTab() {
   try { const h = (location.hash || '').replace('#', ''); return TABS.includes(h) ? h : 'experience'; } catch (e) { return 'experience'; }
 }
@@ -1588,7 +1608,11 @@ function Site() {
           <section className="hero">
             <div className="gutter max-w-7xl mx-auto py-12 sm:py-16 grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-center">
               <div className="flex flex-col gap-6 min-w-0">
-                <span className="eyebrow text-xs font-semibold" style=${{ color: '#9EC2EC' }}>${s.heroEyebrow}</span>
+                <div className="mini-id flex flex-col gap-1.5 pb-5 max-w-xl">
+                  <span className="eyebrow text-[11px] sm:text-xs font-semibold" style=${{ color: '#9EC2EC' }}>Strategic HR & AI Talent Partner</span>
+                  <p className="font-display text-xl sm:text-2xl font-bold text-white leading-tight">Kate Shin-Ae Song <span className="font-semibold" style=${{ color: '#C9D6E8' }}>(송신애)</span></p>
+                  <p className="text-sm leading-relaxed" style=${{ color: '#B9C9E0' }}><span className="whitespace-nowrap">15+ Yrs HR & Talent Acquisition Leader</span> <span aria-hidden="true" style=${{ color: '#6E8DB5' }}>|</span> <span className="whitespace-nowrap">AI Workflow Automator</span></p>
+                </div>
                 <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight text-white">${s.heroTitle}</h1>
                 <p className="text-base sm:text-lg leading-relaxed max-w-3xl" style=${{ color: '#C9D6E8' }}>${s.heroSub}</p>
                 <ul className="flex flex-wrap gap-2">
@@ -1606,7 +1630,7 @@ function Site() {
               <dl className="grid grid-cols-2 gap-3">
                 ${s.facts.map(([n, u, l]) => html`
                   <div key=${n} className="rounded-xl p-4 flex flex-col gap-1.5 min-w-0" style=${{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.14)' }}>
-                    <dt className="font-display text-xl sm:text-2xl font-bold text-white tnum">${n}<span className="text-sm font-medium" style=${{ color: '#9EC2EC' }}>${u ? ' ' + u : ''}</span></dt>
+                    <dt className="font-display text-lg sm:text-xl font-bold text-white tnum">${n}<span className="text-sm font-medium" style=${{ color: '#9EC2EC' }}>${u ? ' ' + u : ''}</span></dt>
                     <dd className="text-xs sm:text-sm leading-snug" style=${{ color: '#C9D6E8' }}>${l}</dd>
                   </div>`)}
               </dl>
